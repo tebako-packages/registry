@@ -16,6 +16,7 @@ hello-runtimes
 fontist
 inkscape
 metanorma
+tebako-cli
 tebako-crypto
 xml2rfc
 tamatebako/tebako-runtime-node
