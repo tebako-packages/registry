@@ -6,32 +6,55 @@ name: ping-aggregate (reusable)
 # same-day publish is visible in the official registry immediately. The
 # 6-hourly schedule is the self-healing backstop — this ping is an
 # immediacy optimization and never fails the caller.
+#
+# The dispatch fires ONLY after the entry is confirmed on the caller's
+# main (#220): a registry PR whose required checks take longer than the
+# wait must not trigger the downstream consumers — the 1.19.2-1 run
+# fired them on a main that did not yet carry the entry. The wait is 30
+# minutes (90 × 20 s); an entry that still has not landed leaves the
+# job green (the ping "never fails the caller"), the aggregate unpoked,
+# the entry_on_main output false for the caller's downstream gating,
+# and the 6-hourly schedule as the backstop.
 
 on:
   workflow_call:
     secrets:
       TEBAKO_CI_PAT_TOKEN:
         required: true
+    outputs:
+      entry_on_main:
+        description: "true when the registry entry reached the feedstock's main within the wait"
+        value: ${{ jobs.ping.outputs.entry_on_main }}
 
 jobs:
   ping:
     runs-on: ubuntu-latest
+    outputs:
+      entry_on_main: ${{ steps.wait.outputs.entry_on_main }}
     steps:
       - name: Wait for the entry on the feedstock's main, then fire the aggregate
+        id: wait
         env:
           GH_TOKEN: ${{ secrets.TEBAKO_CI_PAT_TOKEN }}
           CALLER: ${{ github.repository }}
           TAG: ${{ github.ref_name }}
         run: |
           set -uo pipefail
-          for i in $(seq 1 60); do
+          entry_on_main=false
+          for i in $(seq 1 90); do
             if gh api "repos/$CALLER/contents/tpkg-registry.yaml?ref=main" --jq .content 2>/dev/null \
                  | base64 -d | grep -qF "$TAG"; then
               echo "the registry entry for $TAG is on $CALLER's main"
+              entry_on_main=true
               break
             fi
-            sleep 10
+            sleep 20
           done
+          echo "entry_on_main=$entry_on_main" >> "$GITHUB_OUTPUT"
+          if [ "$entry_on_main" != true ]; then
+            echo "::warning::the registry entry for $TAG never reached $CALLER's main within the wait — the aggregate ping is skipped and the 6-hourly schedule catches up"
+            exit 0
+          fi
           gh api repos/tebako-packages/registry/dispatches \
             -f event_type=feedstock-published \
             -f "client_payload[ref]=$TAG" \
