@@ -4938,888 +4938,7 @@ payloads:
     entrypoints:
     - xml2rfc
   default: 3.34.0
-# source: tebako-packages/tebako-cli
-- name: tebako-cli
-  kind: toolkit
-  versions:
-  - version: 2.8.73
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-cli-2.8.73-aarch64-linux-gnu.tfs
-        sha256: 6fee50dd7215836a36b90d917cf4d2b2c5cc833f64fb3fa0e9b2b4f070b5a03f
-      aarch64-linux-musl:
-        artifact: tebako-cli-2.8.73-aarch64-linux-musl.tfs
-        sha256: 96a81c7ae251221a4c207ac5ed401066cc30367bca8cd42e8275c8aa6689bb7d
-      aarch64-macos:
-        artifact: tebako-cli-2.8.73-aarch64-macos.tfs
-        sha256: c85ecd0be76b2a875ac71f31a9353fcd7ee78ca8da5eda77f6947e5c07c60428
-      x86_64-linux-gnu:
-        artifact: tebako-cli-2.8.73-x86_64-linux-gnu.tfs
-        sha256: 34d58658c715d6a7c36a6d04525eac93bb16c1f0df4f694b638288bfe17c538b
-      x86_64-linux-musl:
-        artifact: tebako-cli-2.8.73-x86_64-linux-musl.tfs
-        sha256: cfc068183c2aaaf0be78f54741adcf1ab89e64067e4e0d0588fae664deb5e0d7
-      x86_64-macos:
-        artifact: tebako-cli-2.8.73-x86_64-macos.tfs
-        sha256: 88aa7488ecf6d9b129e446156fdae214805284e819479cc042490ce4f35e61f4
-      x86_64-windows-ucrt:
-        artifact: tebako-cli-2.8.73-x86_64-windows-ucrt.tfs
-        sha256: 34149f100e67c2ab5ebf9cc7265e4f1c5f51b6a8fcef0fd50cc6bdd984ae81c9
-    release:
-      ref: tfs:github:tebako-packages/tebako-cli:v2.8.73
-    entrypoints:
-    - tebako
-  default: 2.8.73
-# source: tebako-packages/tebako-crypto
-- name: tebako-crypto
-  kind: toolkit
-  versions:
-  - version: 0.18.1
-    platforms:
-      aarch64-macos:
-        artifact: tebako-crypto-0.18.1-aarch64-macos.tfs
-        sha256: 107751e4cebf2a17489037ea605c429c3a6a21257b063033a5d3075e38b00b33
-      x86_64-linux-gnu:
-        artifact: tebako-crypto-0.18.1-x86_64-linux-gnu.tfs
-        sha256: f0490d3b55a2619e7ebc702015e7f517cbd6b4a8c1e40717bb73b9159f6ad7c0
-    release:
-      ref: tfs:github:tebako-packages/tebako-crypto:0.18.1-1
-    signature:
-      keyid: efc3c250f7862a48
-      asc: tebako-crypto-0.18.1-aarch64-macos.tfs.asc
-  default: 0.18.1
-# source: tamatebako/tebako-runtime-node
-- name: node
-  kind: runtime
-  versions:
-  - version: 24.21.0-2.8.22
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.22-24.21.0-linux-gnu-arm64.tfs
-        sha256: 0edbe07490038c8dff7c7cfcf598a64566c25d589f09bbf5fdf5f7a6f780a66f
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.22-24.21.0-linux-musl-arm64.tfs
-        sha256: 2cdb596e1ac1094cc4ad9da9f5a6451ca6f071a54075ba6483f3d22172a25625
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.22-24.21.0-macos-arm64.tfs
-        sha256: 9238ae9db1f1c487aee52a45299029dcf738ff4f6ef1c8f582ae9294fec4f3eb
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.22-24.21.0-linux-gnu-x86_64.tfs
-        sha256: 266624115aaed4cf3c7eef6ca368beabe3279b4b23b2c2f65945d537568a6786
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.22-24.21.0-linux-musl-x86_64.tfs
-        sha256: ddb09beeb806b5ca0bed499e1864e1bf691113f02ed8ef68214e59aeb2b435c2
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.22-24.21.0-macos-x86_64.tfs
-        sha256: aad087d1f66f74cf85b210cb9d637d5097a77ed40f53bec6d04cb7baedd1415d
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.22-24.21.0-windows-ucrt64.tfs
-        sha256: f8d869539144bfb3264c4ddbe94cc5560ddec2e683bc34c3b32a219f34709722
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.22
-  - version: 24.22.0-2.8.47
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.47-node-24.22.0-linux-gnu-arm64.tfs
-        sha256: a4b58cae45ab9bec5a7a82ba30721641103b555332aac41cd9d968960a6ff309
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.47-node-24.22.0-linux-musl-arm64.tfs
-        sha256: 5f0f452fe8a9db4c8fecf6319f622e6a51baebb501be90e55d07082c1194d2c7
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.47-node-24.22.0-macos-arm64.tfs
-        sha256: 202a0d70e0637bdaeaee6e5ef5b506c61759b222fc774ba7666b8c86b2aa5518
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.47-node-24.22.0-linux-gnu-x86_64.tfs
-        sha256: 1469069b877ea373a4607cc6d272a4d9c3650d190f84906a65eee2b129c743ea
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.47-node-24.22.0-linux-musl-x86_64.tfs
-        sha256: 56f5aacdbff088d9ebdf8e9655e9a146c83bbeb43e23534cca87d089adfe6377
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.47-node-24.22.0-macos-x86_64.tfs
-        sha256: dfee805861130be3024f8277a5705f344cbfa6a56eea76e9529cccdcfc0fa64c
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.47-node-24.22.0-windows-ucrt64.tfs
-        sha256: dbc6795799f01e50f9c4d1e8087c923ae458f47558d3b3263da08ac964421da3
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.47
-  - version: 24.22.0-2.8.48
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.48-node-24.22.0-linux-gnu-arm64.tfs
-        sha256: 3b600b507e7c9f317b198c45fc20f997b77033a32f0d0d38032c9f2ce7820cbb
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.48-node-24.22.0-linux-musl-arm64.tfs
-        sha256: 87166049671b2a91a98687b56a1b1e2016566a905edb6f11e768d55a567bc4fe
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.48-node-24.22.0-macos-arm64.tfs
-        sha256: 541bf1d80debdadb0002583feb93ea0eac75b87a39e2384812fa285522fec3e6
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.48-node-24.22.0-linux-gnu-x86_64.tfs
-        sha256: 127777b53d7b167f8c9f723176204d7278eb4175269332b573b505f2618eed4c
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.48-node-24.22.0-linux-musl-x86_64.tfs
-        sha256: e079a5891001391a6a42806c529907354a89bd4a421ada030674c19418cb838d
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.48-node-24.22.0-macos-x86_64.tfs
-        sha256: 7d4c5f8ada10f8c711d9950cac7a0c9de1dc5dbb4c63d35ce5fa8592902f00f9
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.48-node-24.22.0-windows-ucrt64.tfs
-        sha256: fca112872ae49baf3a0650224863fe18de8a04b124fb14fa5bfb96b604aec1d9
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.48
-  - version: 24.22.0-2.8.49
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.49-node-24.22.0-linux-gnu-arm64.tfs
-        sha256: 258350df400fc467e9a4e0c83224e7cd7c8e7e07bc716b65fe25b9d095fdedc1
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.49-node-24.22.0-linux-musl-arm64.tfs
-        sha256: d7f31c43690e61f2ad90084bb9777e45a089b1c12f515d284430737a6b8320e2
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.49-node-24.22.0-macos-arm64.tfs
-        sha256: 98b753678801a80e3b9610937d7e987a33f2a34d07ac623fbac510034fe07825
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.49-node-24.22.0-windows-ucrt-arm64.tfs
-        sha256: c871e4be2be0284122a4ca28730ffcd836be5654726fce67bdfa9d4c894270dc
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.49-node-24.22.0-linux-gnu-x86_64.tfs
-        sha256: 868137bcdf6ade6167d5641026c544b1f5998784bb5daec2bd4090a7d2ca5b58
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.49-node-24.22.0-linux-musl-x86_64.tfs
-        sha256: 4eebc6298d6559216f560685f5e2fa7835a47b7b7615bde0b6f2dcc6ed2a37a4
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.49-node-24.22.0-macos-x86_64.tfs
-        sha256: 8adc20dc771c4efaedebf8043cbc53aa54190c461bd55870c59883e5fae13002
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.49-node-24.22.0-windows-ucrt64.tfs
-        sha256: 147bdd2bb083324141be12bdeab81cc58a740494255f70f4fcec4b6d1884c062
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.49
-  - version: 24.22.0-2.8.55
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.55-node-24.22.0-linux-gnu-arm64.tfs
-        sha256: 55b5e816797446b1e40f1f74a367a392cf6ac3c72d7e4be9a76199eab242af41
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.55-node-24.22.0-linux-musl-arm64.tfs
-        sha256: 03265c0b115cd43826fcca44faec4faccd2c5d50b7d418e62d2c5bdebc87a37e
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.55-node-24.22.0-macos-arm64.tfs
-        sha256: 415b6fcde2e4ca2f9b3dbfeb19b0b2efa66725bc71ceda1bb8451f2f4e7da5a6
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.55-node-24.22.0-windows-ucrt-arm64.tfs
-        sha256: 72fa84d5c15a0e640461b0d5d00f71282fdb225d12f8a69fa74d8ff6c2478ef8
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.55-node-24.22.0-linux-gnu-x86_64.tfs
-        sha256: d66c176bfb0fe1d5db141f3e3f2b865bfd061c2c6c773d04cde7f2dda846c99a
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.55-node-24.22.0-linux-musl-x86_64.tfs
-        sha256: bd5835cc605f852691078d4673243b88ea9f5e7672ed6f93089e1bfabee538b2
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.55-node-24.22.0-macos-x86_64.tfs
-        sha256: 7aa8907649043e6efa44c50d33886316de46d22f1fa5f2030b83ae270c5768a8
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.55-node-24.22.0-windows-ucrt64.tfs
-        sha256: 47b1007f562da3e9d262508b0dccc8ce0955ad0fa15c235d2ed24643a1fd3d2d
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.55
-  - version: 24.22.1-2.8.57
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.57-node-24.22.1-linux-gnu-arm64.tfs
-        sha256: f62ebe318c880a8d5e27a912c3987def0fe89b925d4acf12aca810856f57beb0
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.57-node-24.22.1-linux-musl-arm64.tfs
-        sha256: 35182f67eb36d06756f5e74de72f617757adec5580bf913d7a20b1619255e490
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.57-node-24.22.1-macos-arm64.tfs
-        sha256: fa34c147ca5c2576bb15bc1ac19d9530246b38d117137a6dfade74901d335298
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.57-node-24.22.1-windows-ucrt-arm64.tfs
-        sha256: 2a8fc6cb33b7c1dadc3085e8072b7f81f11ecaa3aa1f87a6fbc28167cd244519
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.57-node-24.22.1-linux-gnu-x86_64.tfs
-        sha256: 767df26aaaba4a059eb7b76f9c7dbeb70fbcf0a4b13b1146bd6a254eca6d7b44
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.57-node-24.22.1-linux-musl-x86_64.tfs
-        sha256: 046f479b2967b76eac612862642ed4abc89d653688ee8460af7d6a38465e4bae
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.57-node-24.22.1-macos-x86_64.tfs
-        sha256: ded4aee7622a4a481203ec8d1c538dc191816230428cb315cc82e733c08bddae
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.57-node-24.22.1-windows-ucrt64.tfs
-        sha256: 131afe300b2e5fbf466c5879318cf25fbc14b1617f1efb9c9744a8b167fab6ea
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.57
-  - version: 24.22.1-2.8.58
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.58-node-24.22.1-linux-gnu-arm64.tfs
-        sha256: c579529c7205ef49095a12c19f9b025801b4bad79ae69baefade3ff64c0dba23
-        blksum:
-          filename: tebako-runtime-2.8.58-node-24.22.1-linux-gnu-arm64.tfs.blksum.json
-          sha256: 78a15505815644977e2f94ac7cb80c9efe2857eddbcad942224d2527ab8c4b7a
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.58-node-24.22.1-linux-musl-arm64.tfs
-        sha256: aa17cc05777dcf73c0eb40aba01cedc3c949675cb9bec18f99165d12db7a802e
-        blksum:
-          filename: tebako-runtime-2.8.58-node-24.22.1-linux-musl-arm64.tfs.blksum.json
-          sha256: 941e6b9abe756ff222cf31d71d51257e7dc72ca59ed1f5f6b85d59d60227a336
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.58-node-24.22.1-macos-arm64.tfs
-        sha256: 788d4942a7fb0adad2ceb6755ef5e494c4e947facb57bbf495234b545cb518d8
-        blksum:
-          filename: tebako-runtime-2.8.58-node-24.22.1-macos-arm64.tfs.blksum.json
-          sha256: 951ce7eb99b183a284514a302b96e656a30c02259d0d983f3b43ed063c6f1c5a
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.58-node-24.22.1-windows-ucrt-arm64.tfs
-        sha256: 5211ea2810ad75016ddfd69247f4c4bdeb0ecaeeabeda1181b75d569a176b09a
-        blksum:
-          filename: tebako-runtime-2.8.58-node-24.22.1-windows-ucrt-arm64.tfs.blksum.json
-          sha256: 0d121475cf69b58c42ace522d21235284a0c1e249d3a186048f72ffdddab2b59
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.58-node-24.22.1-linux-gnu-x86_64.tfs
-        sha256: 25ef00426af2f8a9c18dacfb4254ba41126b08d869fabaa49351db9a34689d8c
-        blksum:
-          filename: tebako-runtime-2.8.58-node-24.22.1-linux-gnu-x86_64.tfs.blksum.json
-          sha256: 8cdfc2ec74454f3bf224a2ca1e9b888f3161b11a6a508bd449599f4e36ddf52f
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.58-node-24.22.1-linux-musl-x86_64.tfs
-        sha256: c2daa5d0bf6c027964781a50bc6838e1d9eaafea5b42b9a6a913c0f9eaae7341
-        blksum:
-          filename: tebako-runtime-2.8.58-node-24.22.1-linux-musl-x86_64.tfs.blksum.json
-          sha256: 7c798021dbfb5b26034f1624daac28f8c0ba2fb5776e14ee32a112c95b9caffe
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.58-node-24.22.1-macos-x86_64.tfs
-        sha256: 86e4ea755ab380ac40c857a1f4351c3f392b84c5b4289b2779b85f69d063a80e
-        blksum:
-          filename: tebako-runtime-2.8.58-node-24.22.1-macos-x86_64.tfs.blksum.json
-          sha256: 9ba8be9f559f3f71e2aab349965426a051b8d05093d73e3187f6d800d5e05557
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.58-node-24.22.1-windows-ucrt64.tfs
-        sha256: 3c4686a3986617d97582ec8d2e5319bd135e63272b94125498a221a3e8358776
-        blksum:
-          filename: tebako-runtime-2.8.58-node-24.22.1-windows-ucrt64.tfs.blksum.json
-          sha256: 0bd8dba6160286de323a8edff40d2e7e0401cbf8b57ddc46db2fa803c8c963aa
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.58
-  - version: 24.22.1-2.8.64
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.64-node-24.22.1-linux-gnu-arm64.tfs
-        sha256: 90739333ffa8e522384e00ab2b3b6c0a3ba9acb5b3d614dc4b2b7c7cd793b321
-        blksum:
-          filename: tebako-runtime-2.8.64-node-24.22.1-linux-gnu-arm64.tfs.blksum.json
-          sha256: 411ae19105efd9508d7e75855be2029a8c240e1383ee9fd35f8be7786f21d898
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.64-node-24.22.1-linux-musl-arm64.tfs
-        sha256: e795aea3db9dbeb1f8f1ae2c148b37e0456fc4669d361b120482fa7c4482a47c
-        blksum:
-          filename: tebako-runtime-2.8.64-node-24.22.1-linux-musl-arm64.tfs.blksum.json
-          sha256: a85527b73f46917cba1ebcb3c73029cdce7bbf339437e4231daee6e1d00c831a
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.64-node-24.22.1-macos-arm64.tfs
-        sha256: 656ed83f43092eeb6891f1711f3ddbf3a0e8de970ee374ff3c8cad725e9ea49e
-        blksum:
-          filename: tebako-runtime-2.8.64-node-24.22.1-macos-arm64.tfs.blksum.json
-          sha256: ade7283927e43eae7b58913d7238110e18c80d7762c9e0008eb5a0a11d3d5e1a
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.64-node-24.22.1-windows-ucrt-arm64.tfs
-        sha256: ff3e39afed0667bc55f0d0a109f410f4babfd4e494e7f964f178ff7bedbae6d4
-        blksum:
-          filename: tebako-runtime-2.8.64-node-24.22.1-windows-ucrt-arm64.tfs.blksum.json
-          sha256: 93307b24602d107527a92346f1d0b0e63933d2057e86bf2dd6afebff88b786fa
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.64-node-24.22.1-linux-gnu-x86_64.tfs
-        sha256: 9cc6b234ec10d577c120c3f29d2d1c755ce1ceb3c3c9cf5ce56a1650c5595e2c
-        blksum:
-          filename: tebako-runtime-2.8.64-node-24.22.1-linux-gnu-x86_64.tfs.blksum.json
-          sha256: d74a0cb2aeb4fd603232b5fbf3aa95819a7677463a66fdb52e5d02a94f6c8020
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.64-node-24.22.1-linux-musl-x86_64.tfs
-        sha256: d959b96ae1cbd217abb48b9a456f0c890de4f58ff36430211c7e6c9ad28d642c
-        blksum:
-          filename: tebako-runtime-2.8.64-node-24.22.1-linux-musl-x86_64.tfs.blksum.json
-          sha256: fabb43e473bbc4b68eae485a60cf6f2ba6f6dd8fef3627c67d71b26b34eadac9
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.64-node-24.22.1-macos-x86_64.tfs
-        sha256: cbd5e41747298d82452daad634a0b1dfa4a42a23bc580b7ef6169ac05b9d1afb
-        blksum:
-          filename: tebako-runtime-2.8.64-node-24.22.1-macos-x86_64.tfs.blksum.json
-          sha256: 1994deee8a65a279f9debc1a6fee81bd30bb13df102e74622be263bd36a01525
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.64-node-24.22.1-windows-ucrt64.tfs
-        sha256: 93668e48b3107e046bd855edf8a2fd7fdb824931d0ef76ad6cdfeedd86c29ec0
-        blksum:
-          filename: tebako-runtime-2.8.64-node-24.22.1-windows-ucrt64.tfs.blksum.json
-          sha256: f495ed75ade67083d3080fa8ffb080299c380ab1e1e3803a1b64a221260193ba
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.64
-  - version: 24.22.2-2.8.75
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.75-node-24.22.2-linux-gnu-arm64.tfs
-        sha256: 32ab250bb923f113afd10d79e55d4cae1d6ac43afb439f6342b0a14fe23e3700
-        blksum:
-          filename: tebako-runtime-2.8.75-node-24.22.2-linux-gnu-arm64.tfs.blksum.json
-          sha256: 540dd71375f5b09f2c4f39b728831836a873a77203b726c90e1cc30aad3e45b6
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.75-node-24.22.2-linux-musl-arm64.tfs
-        sha256: 16c8f39229e4d8de7319a87afcf9aad6142417b01ac5b9a6903cf7c8fe6ea687
-        blksum:
-          filename: tebako-runtime-2.8.75-node-24.22.2-linux-musl-arm64.tfs.blksum.json
-          sha256: 6157c278e75c5ce0a5d2b6ff5f64d3cc29c608fe1827041f01a8386aaedf789a
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.75-node-24.22.2-macos-arm64.tfs
-        sha256: 352d7b964e8d5258817ae7431e774532c1be691c3fa55449e00d8db81ed51c5f
-        blksum:
-          filename: tebako-runtime-2.8.75-node-24.22.2-macos-arm64.tfs.blksum.json
-          sha256: 80221a71881826254a7ea7a37fc98b2262df2d2a2b8477b9abf96ded4d992fc3
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.75-node-24.22.2-windows-ucrt-arm64.tfs
-        sha256: eb00cb2fa149d31d763bf24791596a3e67d610a421cc4356714e0f3aa8a5d98c
-        blksum:
-          filename: tebako-runtime-2.8.75-node-24.22.2-windows-ucrt-arm64.tfs.blksum.json
-          sha256: b207360e70843dacd0b1456799894ba01919a98ecd23a47a3e97f32359b20e4c
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.75-node-24.22.2-linux-gnu-x86_64.tfs
-        sha256: 72e0f585b741e63c2232c690fb884a675b9306ed2875c1a84847e3d0c16819ed
-        blksum:
-          filename: tebako-runtime-2.8.75-node-24.22.2-linux-gnu-x86_64.tfs.blksum.json
-          sha256: f3de3124e5525b54838b85769d10ae75840ce5cf9a49d475a1f290b146a363b6
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.75-node-24.22.2-linux-musl-x86_64.tfs
-        sha256: 94c40948ced5879d3ced0d153370a2ccdf1fd024d1b042ee8e921d74786d4416
-        blksum:
-          filename: tebako-runtime-2.8.75-node-24.22.2-linux-musl-x86_64.tfs.blksum.json
-          sha256: e61085c060b71eb5753cc97d5e0d7b89d632a0d051d2ce35b36208a641eaad68
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.75-node-24.22.2-macos-x86_64.tfs
-        sha256: 36332490f056d1b33f491e18a3db6f59646287c64ec03ba80bf77a456b9655f9
-        blksum:
-          filename: tebako-runtime-2.8.75-node-24.22.2-macos-x86_64.tfs.blksum.json
-          sha256: 6790e2adbcf86c0849ba24400e0ed2e0b561913b12c9f0f33fa4269ccfe6a15f
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.75-node-24.22.2-windows-ucrt64.tfs
-        sha256: b2faadbb760a639f8028c401747b2006a22a58df5c0fb108134eb83336881a17
-        blksum:
-          filename: tebako-runtime-2.8.75-node-24.22.2-windows-ucrt64.tfs.blksum.json
-          sha256: e0d9f91737dd06b3c9a89b70ca4cc15f60e792aaed8a7d5f61f6f709b23df1ac
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.75
-  - version: 24.22.3-2.8.102
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.102-node-24.22.3-linux-gnu-arm64.tfs
-        sha256: 56b93f797e5d6a6c61367e866bac00a31d4551336261c89ad5798532f4fb57c4
-        blksum:
-          filename: tebako-runtime-2.8.102-node-24.22.3-linux-gnu-arm64.tfs.blksum.json
-          sha256: 837552f646a151b062a06f04f3884cbf7e333307b533a6c3a246b97179940f49
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.102-node-24.22.3-linux-musl-arm64.tfs
-        sha256: 7d5d85e79746f39539bd5aa67db3c0cf86da8358eabee4a7a0da8dc51a8ff161
-        blksum:
-          filename: tebako-runtime-2.8.102-node-24.22.3-linux-musl-arm64.tfs.blksum.json
-          sha256: 4c4525d3fbca6f0a13b8e33aaacb9ad1b4f4d22f7a558ac17d1b8c7f00385c00
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.102-node-24.22.3-macos-arm64.tfs
-        sha256: d01b1de9bbdaed19bd94a1c530ff08a0f3368501679bf1b0540f07d14b6011fa
-        blksum:
-          filename: tebako-runtime-2.8.102-node-24.22.3-macos-arm64.tfs.blksum.json
-          sha256: 6a129e2d2f62d2785f9aaa0a9f357f10185cce80ad9971d9d1933b82f5345c9c
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.102-node-24.22.3-windows-ucrt-arm64.tfs
-        sha256: 0def41a60f79692919f0cc32cdd1cf738ef2cd3c3d22a967ed6395d90ff99a37
-        blksum:
-          filename: tebako-runtime-2.8.102-node-24.22.3-windows-ucrt-arm64.tfs.blksum.json
-          sha256: 68b9984460315fc7aa58a4d02452f462781283d92c8f59162d2361e81585310b
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.102-node-24.22.3-linux-gnu-x86_64.tfs
-        sha256: e144cea68eef3e25e98d180d69179e397377da469f6397ca9d79cd8f6003bd0e
-        blksum:
-          filename: tebako-runtime-2.8.102-node-24.22.3-linux-gnu-x86_64.tfs.blksum.json
-          sha256: ec545ec194baeda93a2cc655b7578aa680cbc7c39fa430f1129fa697aef80886
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.102-node-24.22.3-linux-musl-x86_64.tfs
-        sha256: 32ac23576570d8059f798471533f5377a5cca733aa6c52790938a25a60c6ede6
-        blksum:
-          filename: tebako-runtime-2.8.102-node-24.22.3-linux-musl-x86_64.tfs.blksum.json
-          sha256: b31146d23063745575471a807dbea1ae4194d17dbeca3929274fc6476c6b4d16
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.102-node-24.22.3-macos-x86_64.tfs
-        sha256: 485c67c3758e2e9be21b173b76211c54efc6cf67c9d6a1da5c12900f3ddd4d9c
-        blksum:
-          filename: tebako-runtime-2.8.102-node-24.22.3-macos-x86_64.tfs.blksum.json
-          sha256: 0d7e90e9213c487b82bd3493020b4f0b654243c14ac34f58c51166fae543f751
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.102-node-24.22.3-windows-ucrt64.tfs
-        sha256: b14341d06bc7b3ead746663bcc4eeed9efcc3b5a85a8b5cbc9eeebe50fb519f0
-        blksum:
-          filename: tebako-runtime-2.8.102-node-24.22.3-windows-ucrt64.tfs.blksum.json
-          sha256: 474666ac31fa9ee94a0f6ad02d020ddd72c4b9b47fed785a0cd49723eded8708
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.102
-  - version: 24.24.0-2.8.103
-    implementation: node
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.103-node-24.24.0-linux-gnu-arm64.tfs
-        sha256: 21e5eb1dfd01d054c1dd71ec4a9d7249b36f57cff466b8b4666a18e78e9e3920
-        blksum:
-          filename: tebako-runtime-2.8.103-node-24.24.0-linux-gnu-arm64.tfs.blksum.json
-          sha256: ac368c43510f235fbfa4e4ec3009c44721ec0bb51f48e4a8ae823c9a8b85fbec
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.103-node-24.24.0-linux-musl-arm64.tfs
-        sha256: b8f0487e00e0df600582e6d6e2a0e406a45baf29f97e2ef99814c7ebbacdff23
-        blksum:
-          filename: tebako-runtime-2.8.103-node-24.24.0-linux-musl-arm64.tfs.blksum.json
-          sha256: 34a3604c5c403168bc0ae90d7d5bda922225ed7b0c6487e15b11ef7dd45fc54a
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.103-node-24.24.0-macos-arm64.tfs
-        sha256: b0879d29567665ff45b17320c6fadd1c84054530d9b31bc2d2358ea13e851847
-        blksum:
-          filename: tebako-runtime-2.8.103-node-24.24.0-macos-arm64.tfs.blksum.json
-          sha256: a4c4ab9dd58766da94af2c75663f850825adc1d62e619c8e6f5bf47cb0f076dd
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.103-node-24.24.0-windows-ucrt-arm64.tfs
-        sha256: 00a3e7b0489d4bcab6d84ccdb91a75a073206288fab69ab302a49f57f7042742
-        blksum:
-          filename: tebako-runtime-2.8.103-node-24.24.0-windows-ucrt-arm64.tfs.blksum.json
-          sha256: e84e5af0b0bc40fac134607723271b4c31ea59c14164f06efb134c6e9c622557
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.103-node-24.24.0-linux-gnu-x86_64.tfs
-        sha256: 66b3003813b62e88a708db93bdef799039c382734cba74652d9b891fb753aa70
-        blksum:
-          filename: tebako-runtime-2.8.103-node-24.24.0-linux-gnu-x86_64.tfs.blksum.json
-          sha256: 2f7ede59fbae7de702a9bfb4653480794e20fe7f9e1b290c996314d9f0ecd2a9
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.103-node-24.24.0-linux-musl-x86_64.tfs
-        sha256: 3d01d557878bb31547f5afbcc49e1983f82f7bf5bc10265024eb0e2ca7dcbd87
-        blksum:
-          filename: tebako-runtime-2.8.103-node-24.24.0-linux-musl-x86_64.tfs.blksum.json
-          sha256: 44a150e4d0b94b7154f3f29434f0b417e0b0f4c30e5920e88e3356dc27d7bb4d
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.103-node-24.24.0-macos-x86_64.tfs
-        sha256: 1d6b15fc3e3941d54e4a2935776c91822a0c6a8cfb6ca048cac7b6cf3c15cdc3
-        blksum:
-          filename: tebako-runtime-2.8.103-node-24.24.0-macos-x86_64.tfs.blksum.json
-          sha256: ffd5962f28ce6fa93250197d34385660605664e2a15ff7af521c8d55cc6a02b3
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.103-node-24.24.0-windows-ucrt64.tfs
-        sha256: 3d1f720c33bedff3d0acc49e5522bf4f1a7c971741c1e7e4c8adc26619f5ec55
-        blksum:
-          filename: tebako-runtime-2.8.103-node-24.24.0-windows-ucrt64.tfs.blksum.json
-          sha256: 5e0d761533dfd721d2660c8d3cb50d50a91bfdf2e58bed9c697901566820309f
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.103
-  engine: node
-  default: 24.24.0-2.8.103
-# source: tamatebako/tebako-runtime-bun
-- name: bun
-  kind: runtime
-  versions:
-  - version: 1.4.2-2.8.22
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.22-1.4.2-linux-gnu-arm64.tfs
-        sha256: 40f1c68b496f48bd8db9168464bca6a9b34f6940a610890369292a72e0837920
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.22-1.4.2-macos-arm64.tfs
-        sha256: b8dcd15ae7cc9f5c0b42af665d00037364f9d47e0b0eea78a846f1d7a52efda9
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.22-1.4.2-linux-gnu-x86_64.tfs
-        sha256: fb48f664b0f59990a94673a3154ee7fda65849a7fd87c4c4a287f5490d873b63
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.22-1.4.2-macos-x86_64.tfs
-        sha256: 4f1cd2a85613b5504022671368ae91a8facc2aec5fe6c25312f181d82674a1cf
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.22-1.4.2-windows-ucrt64.tfs
-        sha256: 2ab15779b27cebdf2d1ea6a6129cab1258ff0a57ffca72c039e03cc0c23628ec
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.22
-  - version: 1.4.3-2.8.47
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.47-bun-1.4.3-linux-gnu-arm64.tfs
-        sha256: ee9c041404877c84966d0d887ce2b49c0f51f129c5e273328ab022e00ff90a23
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.47-bun-1.4.3-linux-musl-arm64.tfs
-        sha256: d8d755af34eab83e6f8cedcd691463d27ec2aff1c492bca9817f232a17544335
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.47-bun-1.4.3-macos-arm64.tfs
-        sha256: c31a08259265e3578b30e3665fdf1d466af6d71eec6f6dc5c5b0bfc9c1c220d3
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.47-bun-1.4.3-linux-gnu-x86_64.tfs
-        sha256: 6342e56c6fbf8dff9ecd3da37f35b41374ecdf41f49cc538fe62e6d9297b24e2
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.47-bun-1.4.3-linux-musl-x86_64.tfs
-        sha256: 4d83f73b863a7d1c0e8368ccb2ff0a4b4e57f16fb3ef25510a7b3dce7a6c299e
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.47-bun-1.4.3-macos-x86_64.tfs
-        sha256: 38681cf2c99e2c353ebf8bd08a17fc327e48f1926ee2ea0055b4954f73ac9446
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.47-bun-1.4.3-windows-ucrt64.tfs
-        sha256: b364262485b8be867bcb8d3125601c83542b0c5fa8b1ffb4eb7751da758a4d28
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.47
-  - version: 1.4.3-2.8.50
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.50-bun-1.4.3-linux-gnu-arm64.tfs
-        sha256: 7853d770e38344ff420f90010879e765a240cfd9f14d08386d5938bb5d36ea28
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.50-bun-1.4.3-linux-musl-arm64.tfs
-        sha256: c62da55c92538c68556013ba16f64e358abbe1db30e349b0e553e99d5fbfe49f
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.50-bun-1.4.3-macos-arm64.tfs
-        sha256: 601816bbcb6787ebd1f312c3122d9f12cba692dee560a02e93863382ee93bae0
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.50-bun-1.4.3-windows-ucrt-arm64.tfs
-        sha256: a946308f9a5ce01145e12970ebdae4ca57972dc433061333def00b0b750b0072
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.50-bun-1.4.3-linux-gnu-x86_64.tfs
-        sha256: 460be70fa468dae4e21bbf74c67a59bb6244efbf1fbbd724bfd90221fd17bd09
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.50-bun-1.4.3-linux-musl-x86_64.tfs
-        sha256: 24f06f8b4eb7adbe9360ff46f7279f45d5c8f7120519f56824286bc11066a252
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.50-bun-1.4.3-macos-x86_64.tfs
-        sha256: '09fb9fa256e958fa676cc3a8093a5a3350fb519944d7af60598a41e10f5d3073'
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.50-bun-1.4.3-windows-ucrt64.tfs
-        sha256: 3f8eb8c01f2f56c999064739f8fb981387f0209c0b215ad30924140dbaee7f96
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.50
-  - version: 1.4.3-2.8.55
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.55-bun-1.4.3-linux-gnu-arm64.tfs
-        sha256: 8de637f904b661ca3c80e567ae4db7b22d29e83c2b44bbb3720c65e62bb71b0d
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.55-bun-1.4.3-linux-musl-arm64.tfs
-        sha256: c2018d6dcae85cf3ac6ba0dfc5ed09d88308bfe7426b662ee30ee6d21da6f17d
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.55-bun-1.4.3-macos-arm64.tfs
-        sha256: 37495b8ef91ecaff00a771d920d7d45a437e71fce02b2791c263163e5954a907
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.55-bun-1.4.3-windows-ucrt-arm64.tfs
-        sha256: 51f1b9063ab718000c442d235c781cd5a2e8b5cbecc19c4d10a6446829adbe46
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.55-bun-1.4.3-linux-gnu-x86_64.tfs
-        sha256: 7729b7c4aa887dde8d89bcd4e26f8ce0a32e46e896c8dbaf91e39ad1c86c5f25
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.55-bun-1.4.3-linux-musl-x86_64.tfs
-        sha256: bcfb9aa0d9eca1462d6c7245c492e41d372460d8fbc2acd04833223d37b49dac
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.55-bun-1.4.3-macos-x86_64.tfs
-        sha256: 8fcbbcf5762abd8b60d4a549bea7fc67c8223d22a81363b7a816568ff2e51e59
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.55-bun-1.4.3-windows-ucrt64.tfs
-        sha256: c35215414b793f7f8db1cf37a6d11ed13cf90374885684daf40f975fd28ad99b
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.55
-  - version: 1.4.4-2.8.57
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.57-bun-1.4.4-linux-gnu-arm64.tfs
-        sha256: 9e3afaafbc4b33202e1edb6f9b8f09632320f39de657b9b3ce3e3f7bf2c0c9bc
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.57-bun-1.4.4-linux-musl-arm64.tfs
-        sha256: af61ad12be7458cf7cb6730c3e7ff0868e79622911d5b7c540020b375a58d09c
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.57-bun-1.4.4-macos-arm64.tfs
-        sha256: 427f5d7b741c2a2835e2f8979eec834e163dea6626089768e3d4899ff1571e9d
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.57-bun-1.4.4-windows-ucrt-arm64.tfs
-        sha256: 9c379a4f60aadfda8ce179a31af7bc0d6bf13cf399eb4caa573be5e6963042c8
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.57-bun-1.4.4-linux-gnu-x86_64.tfs
-        sha256: 5f5c1b28a5cecb89772330e79d2ca5e2090ab33781348c2059066c7c6491bcd1
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.57-bun-1.4.4-linux-musl-x86_64.tfs
-        sha256: 0702f828ba834f57c28c34529b1899bb25e9e9deec7cddec68e5e07dea9e141a
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.57-bun-1.4.4-macos-x86_64.tfs
-        sha256: f57ec7704f938b042c2410cf27505fe7d0a273bf21df312bee9de2b784bdc01a
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.57-bun-1.4.4-windows-ucrt64.tfs
-        sha256: e45bb530f83626ec114466eff9d6406248ee5cd2a0a041e829e705335bafa74e
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.57
-  - version: 1.4.4-2.8.58
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.58-bun-1.4.4-linux-gnu-arm64.tfs
-        sha256: 4a9c06b379a3dac819f819d299e797910104a0b112941fd184094eb3f53fe219
-        blksum:
-          filename: tebako-runtime-2.8.58-bun-1.4.4-linux-gnu-arm64.tfs.blksum.json
-          sha256: 9da2c458ef2cbd42752bcc0962cb585e3e925b9d085f3029be48ef72a69175f2
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.58-bun-1.4.4-linux-musl-arm64.tfs
-        sha256: 47faf27cd7c3d3e27340e7fb06d5e1b8289b5938376480a414c6804fb41c0d48
-        blksum:
-          filename: tebako-runtime-2.8.58-bun-1.4.4-linux-musl-arm64.tfs.blksum.json
-          sha256: 969332d1b1caa504f26e174ef5639fbb9d4273bf059bef9a01911048259453d4
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.58-bun-1.4.4-macos-arm64.tfs
-        sha256: 38e81abcabd450e30aa44cbc368427f523a40c342a2542186475e87289c78099
-        blksum:
-          filename: tebako-runtime-2.8.58-bun-1.4.4-macos-arm64.tfs.blksum.json
-          sha256: 64ba91a190554498a79a94876c1daedf60a752d586a3eb58ff3795419acba4e7
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.58-bun-1.4.4-windows-ucrt-arm64.tfs
-        sha256: daae2db8ceb488ad767a25b72f9fb6ebb43d51d7a474184a20369b6c1ab28c86
-        blksum:
-          filename: tebako-runtime-2.8.58-bun-1.4.4-windows-ucrt-arm64.tfs.blksum.json
-          sha256: 50789e2ebf5b37982fa65d793e8b5faa65c4a70989fb767c58927dbf5ab5da28
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.58-bun-1.4.4-linux-gnu-x86_64.tfs
-        sha256: 8bc3b83725cd726d461decbaf2b7f7bebb7ee6ff15e58e0fd1f66d87e44b04ac
-        blksum:
-          filename: tebako-runtime-2.8.58-bun-1.4.4-linux-gnu-x86_64.tfs.blksum.json
-          sha256: ac4cd00062e525ff7eec61e7ca4266e34e91bd6852fbeaf69eedd34c8a5a3376
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.58-bun-1.4.4-linux-musl-x86_64.tfs
-        sha256: 22b206536ed613ac1be8aeba86f218764defaa98eb20e343c5f217396148ce24
-        blksum:
-          filename: tebako-runtime-2.8.58-bun-1.4.4-linux-musl-x86_64.tfs.blksum.json
-          sha256: 921147461b22a25f8cdcbf5c4b61854f861f71d72916d7cbddc17af7b0705336
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.58-bun-1.4.4-macos-x86_64.tfs
-        sha256: 93ad3baeea0b5d4ad206b9a7bd689d23c66decce95d588e34b9c2ef3468650c1
-        blksum:
-          filename: tebako-runtime-2.8.58-bun-1.4.4-macos-x86_64.tfs.blksum.json
-          sha256: fb6c7fe552dcf02620e906b641eb1c15457553a2590fcab99d4a63344c05afc3
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.58-bun-1.4.4-windows-ucrt64.tfs
-        sha256: 5b02856c53070a31c9c178c9241a1efda684a42cdfcdf9f7f4e59476854ae08f
-        blksum:
-          filename: tebako-runtime-2.8.58-bun-1.4.4-windows-ucrt64.tfs.blksum.json
-          sha256: c7344eaf78782862a98b5ed49a9a42da3dc84c3705030e5e1d665f615064e9bf
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.58
-  - version: 1.4.4-2.8.65
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.65-bun-1.4.4-linux-gnu-arm64.tfs
-        sha256: ad4283496eff600fcd71c3d47b808f82a568175f16a1c553b17bb351f82e240c
-        blksum:
-          filename: tebako-runtime-2.8.65-bun-1.4.4-linux-gnu-arm64.tfs.blksum.json
-          sha256: 9a86a2c6e404af84adf14c0de8103e5eccb1365e62ce9d88e28b51d4293dfa3b
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.65-bun-1.4.4-linux-musl-arm64.tfs
-        sha256: a2e222995591cd6c88d393731ac012946f9522bfb9044a850c735985cacc6a09
-        blksum:
-          filename: tebako-runtime-2.8.65-bun-1.4.4-linux-musl-arm64.tfs.blksum.json
-          sha256: '094ec1093364541c7740936269cf6028d34683ae522a7d47258f541781666d97'
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.65-bun-1.4.4-macos-arm64.tfs
-        sha256: 9581e7a9c4016e1e6ab11c194f361abe773de0c7a416601eabd383f35ce13aa5
-        blksum:
-          filename: tebako-runtime-2.8.65-bun-1.4.4-macos-arm64.tfs.blksum.json
-          sha256: 9f89dd1dccd7bcd552806054b305b3e4cc1fceb63f1c109618dc729ad00605d0
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.65-bun-1.4.4-windows-ucrt-arm64.tfs
-        sha256: 4d04867e5ded0a5df87f8475e95640bf49616eb41005cfa0f1bc816f17339140
-        blksum:
-          filename: tebako-runtime-2.8.65-bun-1.4.4-windows-ucrt-arm64.tfs.blksum.json
-          sha256: 89a5b9e17ac1f3e029d4c6e3a63195a6d896f308953e6d630c2951a6e9f4e21b
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.65-bun-1.4.4-linux-gnu-x86_64.tfs
-        sha256: '091d6891c42445dc9ec600235b052faa8cf462c3a2b1a5c74a57542192479e46'
-        blksum:
-          filename: tebako-runtime-2.8.65-bun-1.4.4-linux-gnu-x86_64.tfs.blksum.json
-          sha256: 243ff41e69c34f0666c5a1a273cb74dbb75611387956b57503a0c33b42288fcf
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.65-bun-1.4.4-linux-musl-x86_64.tfs
-        sha256: 5de9c5fe7da2a2e8b3c066736792eefbd6a783396cd31ede9c3a83ae43c0e423
-        blksum:
-          filename: tebako-runtime-2.8.65-bun-1.4.4-linux-musl-x86_64.tfs.blksum.json
-          sha256: 5c861fe4fab2f4695e9783967af3eae99c5899b32193b6b77a19b05332f701b7
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.65-bun-1.4.4-macos-x86_64.tfs
-        sha256: aa1a98d71277017a8629cbf0c6cc5eaf95490b19f4fb3192a99f726ea0a96cef
-        blksum:
-          filename: tebako-runtime-2.8.65-bun-1.4.4-macos-x86_64.tfs.blksum.json
-          sha256: f57909d84d351e97b26b9d26bdfafe1af69ad0bdc79c202d5f361c1bae2d24e6
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.65-bun-1.4.4-windows-ucrt64.tfs
-        sha256: 586a98a70b0ed3b4b2afb5b9a6a0ad3b5f2e2782396abfc1748b0b3701a66a0e
-        blksum:
-          filename: tebako-runtime-2.8.65-bun-1.4.4-windows-ucrt64.tfs.blksum.json
-          sha256: ac817fc7d31167cca696c7cb762f5e943286f72d06fb841281662fd4da3c227f
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.65
-  - version: 1.4.4-2.8.75
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.75-bun-1.4.4-linux-gnu-arm64.tfs
-        sha256: 17c763e129bdfef0e378b08bbdb05d3c8f3d1c42c605918ced01a2950fa0786c
-        blksum:
-          filename: tebako-runtime-2.8.75-bun-1.4.4-linux-gnu-arm64.tfs.blksum.json
-          sha256: 826e06770943380065229385a4a196d5d3924638e9bb647ded8095754f213563
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.75-bun-1.4.4-linux-musl-arm64.tfs
-        sha256: 7d6d3d1ff0707bab9eaf4773a7698b678f1b5d26fd8fb19f8bfa21fa2779a588
-        blksum:
-          filename: tebako-runtime-2.8.75-bun-1.4.4-linux-musl-arm64.tfs.blksum.json
-          sha256: 544dd4879391f73535cabc18ac646251d4ac71611ab58ca7663eada7b23ce298
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.75-bun-1.4.4-macos-arm64.tfs
-        sha256: 6634614f84118537a6ccb7439818c6cbb4ac1ce3876409d248a2076ed670d0f0
-        blksum:
-          filename: tebako-runtime-2.8.75-bun-1.4.4-macos-arm64.tfs.blksum.json
-          sha256: f234e7ca601496e6236cc9b06fc91b4dbd0dc6ddc47809c3547fa6beb421236d
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.75-bun-1.4.4-windows-ucrt-arm64.tfs
-        sha256: 3ef73fa40ba7420c6c0363ea1bdbd635e83aedb50bda6068ec46185be893e392
-        blksum:
-          filename: tebako-runtime-2.8.75-bun-1.4.4-windows-ucrt-arm64.tfs.blksum.json
-          sha256: 5fc0e67089ea143f3d1ca58afae0ca822d8ef955dea74e6c32bfd51ba9e04b7b
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.75-bun-1.4.4-linux-gnu-x86_64.tfs
-        sha256: 9a9a5da29aeb5110a25c858d1b1bc87997049f12b41884f5ed4cb214564fff8e
-        blksum:
-          filename: tebako-runtime-2.8.75-bun-1.4.4-linux-gnu-x86_64.tfs.blksum.json
-          sha256: '08e45d8129471de8867fff6d6b4d7c78b27b78fe41c8ce01cbe5badc5ab63dc9'
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.75-bun-1.4.4-linux-musl-x86_64.tfs
-        sha256: 42e3a662380c01c74af058c3a19f3ce3c45224cae77cea88f01a8701a02e4942
-        blksum:
-          filename: tebako-runtime-2.8.75-bun-1.4.4-linux-musl-x86_64.tfs.blksum.json
-          sha256: 1e78daa9ef7829c7113670940d0042e82aec5160e47af1d15015448ba03b054a
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.75-bun-1.4.4-macos-x86_64.tfs
-        sha256: 14ae7b28d12d3cf60c8aae69a58adeccf8d73a15fdb1935d70fb59b6e1d78b8d
-        blksum:
-          filename: tebako-runtime-2.8.75-bun-1.4.4-macos-x86_64.tfs.blksum.json
-          sha256: 1f1fe406b289a67cf703ae87d4e17cecd546052a4508620ab40d4762ba82e38b
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.75-bun-1.4.4-windows-ucrt64.tfs
-        sha256: 9be9fd7a0ee19069b560a842cb4daee5e79b306e91499a24b0c1e812ed4e3391
-        blksum:
-          filename: tebako-runtime-2.8.75-bun-1.4.4-windows-ucrt64.tfs.blksum.json
-          sha256: 024d9eb9222675ac99cd7bfa1a12e44cd330f59f4e670ec8d69a94f60cd50d47
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.75
-  - version: 1.4.5-2.8.102
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.102-bun-1.4.5-linux-gnu-arm64.tfs
-        sha256: 2b9b0a9d629fa0822a3ac85fe118e9b11c04eea19e522fd579589c6e52f7a1d7
-        blksum:
-          filename: tebako-runtime-2.8.102-bun-1.4.5-linux-gnu-arm64.tfs.blksum.json
-          sha256: f909a2d7de97ed7bb3f46b1001d6413c39bc1f9f5853a76e4f873275bf8eca95
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.102-bun-1.4.5-linux-musl-arm64.tfs
-        sha256: 20fc87246fb4f67799868c36aa285c7ce1180615f58f009691211d57f95f3711
-        blksum:
-          filename: tebako-runtime-2.8.102-bun-1.4.5-linux-musl-arm64.tfs.blksum.json
-          sha256: dc7bb7215487ac78e5ce32b88aa869301ec50612b2f091736a509f3d99231f68
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.102-bun-1.4.5-macos-arm64.tfs
-        sha256: efcc281861d4b5585858fc0a72cc7c4a098df1239be4d1c878afe67d58150f95
-        blksum:
-          filename: tebako-runtime-2.8.102-bun-1.4.5-macos-arm64.tfs.blksum.json
-          sha256: add64fcba7494aee8f4ee647599f3c5a618a08db19b1cd5e62ab66bccc9788f6
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.102-bun-1.4.5-windows-ucrt-arm64.tfs
-        sha256: 45d9a3576d9bc35c44f09265addbd103a1f4e72527bb7933e8abbb0122b6a154
-        blksum:
-          filename: tebako-runtime-2.8.102-bun-1.4.5-windows-ucrt-arm64.tfs.blksum.json
-          sha256: 6dcc5886d533fe7c99581af31408244b066a810e55097f2ae75fd91f0b48a2a0
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.102-bun-1.4.5-linux-gnu-x86_64.tfs
-        sha256: 8ce2d0a2d18d4533ce163c46b0da82aabb22b6a8e360fd8963a6aa166d6fc2a0
-        blksum:
-          filename: tebako-runtime-2.8.102-bun-1.4.5-linux-gnu-x86_64.tfs.blksum.json
-          sha256: c4865273468f1e52cd28933ed879a5c199de9f29099d0abd076696873f57bf15
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.102-bun-1.4.5-linux-musl-x86_64.tfs
-        sha256: b36faa41d9575a3435495e59a8d1a5440c29c1ba5dedbeb46d117a9b25fe540c
-        blksum:
-          filename: tebako-runtime-2.8.102-bun-1.4.5-linux-musl-x86_64.tfs.blksum.json
-          sha256: 9069b706a5216b659af4c570964ca5d647f9dc4fd9a9c867a77673f75e7e1eb1
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.102-bun-1.4.5-macos-x86_64.tfs
-        sha256: 5fa46fe8d72316986a1e6e188208a7e4c166833a746c83b37eb0dfa9f4e73d8a
-        blksum:
-          filename: tebako-runtime-2.8.102-bun-1.4.5-macos-x86_64.tfs.blksum.json
-          sha256: de2324fc6c30d75179c78be7132679d21032ead03ff9f77644b2a73408c2392f
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.102-bun-1.4.5-windows-ucrt64.tfs
-        sha256: 5b7c34dc063126c78a51cab582b3ed28702482a417525c01d9f3d88e6aabdf1e
-        blksum:
-          filename: tebako-runtime-2.8.102-bun-1.4.5-windows-ucrt64.tfs.blksum.json
-          sha256: beafc6d927f6efafb5a1f826980d115fbba5be998036dd10fae724e424d334d4
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.102
-  - version: 1.4.5-2.8.103
-    platforms:
-      aarch64-linux-gnu:
-        artifact: tebako-runtime-2.8.103-bun-1.4.5-linux-gnu-arm64.tfs
-        sha256: f125827fbb4a92c7c761550c06a77afa96fecf9915399993b2b54be95ae4a1e9
-        blksum:
-          filename: tebako-runtime-2.8.103-bun-1.4.5-linux-gnu-arm64.tfs.blksum.json
-          sha256: 69e881f7ca2ad25f30e89bb7b42e12a0113135e734170f57b2cc667dd5d9373c
-      aarch64-linux-musl:
-        artifact: tebako-runtime-2.8.103-bun-1.4.5-linux-musl-arm64.tfs
-        sha256: 13496f35ed6f1850ea2e5d5a073823a8dfee69c3a6cc6f082ca3077b657a4475
-        blksum:
-          filename: tebako-runtime-2.8.103-bun-1.4.5-linux-musl-arm64.tfs.blksum.json
-          sha256: 02f6753fa1b87e1c51db5a94fe4c1c62c5b3fb773d94040ea6e2d6b2c444108c
-      aarch64-macos:
-        artifact: tebako-runtime-2.8.103-bun-1.4.5-macos-arm64.tfs
-        sha256: 4d06ccf7b95c2df77e0b2587953e5a5b3c28fceda0e2d2e7e158f93d0c05d561
-        blksum:
-          filename: tebako-runtime-2.8.103-bun-1.4.5-macos-arm64.tfs.blksum.json
-          sha256: 62323a7856b7ac4d3d9f33cdcb2247c7e0424769706383f083d13b5495ab73e1
-      aarch64-windows-ucrt:
-        artifact: tebako-runtime-2.8.103-bun-1.4.5-windows-ucrt-arm64.tfs
-        sha256: ac6f31775cb27a7341d8ce4e52b191a9e3235549d7e68cbbb72c2dc4faeec8b3
-        blksum:
-          filename: tebako-runtime-2.8.103-bun-1.4.5-windows-ucrt-arm64.tfs.blksum.json
-          sha256: bde5b8e36f5d71e85f8acf3cff382cbca6d1bb63314f24fc60e04ae687755d02
-      x86_64-linux-gnu:
-        artifact: tebako-runtime-2.8.103-bun-1.4.5-linux-gnu-x86_64.tfs
-        sha256: 4d4aa917d1d22576a83177b3c9977009e0fdd98ed03b9083d6c44889cfe5f10d
-        blksum:
-          filename: tebako-runtime-2.8.103-bun-1.4.5-linux-gnu-x86_64.tfs.blksum.json
-          sha256: 227c548ed20998cca74fe4094f714295f927a1f84fc04b91c14d19907aa0178e
-      x86_64-linux-musl:
-        artifact: tebako-runtime-2.8.103-bun-1.4.5-linux-musl-x86_64.tfs
-        sha256: 92cd4079cdaa37cc7897c21cc826dc5215335dd2e6fa69a41ca48baeaaa47084
-        blksum:
-          filename: tebako-runtime-2.8.103-bun-1.4.5-linux-musl-x86_64.tfs.blksum.json
-          sha256: 27c6eefd42e071fd7dc0415e76d69a290036e096c819f4d80714da085fb7e04e
-      x86_64-macos:
-        artifact: tebako-runtime-2.8.103-bun-1.4.5-macos-x86_64.tfs
-        sha256: cf281d09c049b0b2948411e086a7e46627e286e79ac0ca06700f689cd7cfd29f
-        blksum:
-          filename: tebako-runtime-2.8.103-bun-1.4.5-macos-x86_64.tfs.blksum.json
-          sha256: c56e30c4c7f6e69d2a6a50f258b6aed95879a726a8b729e2be0f5162c56568d1
-      x86_64-windows-ucrt:
-        artifact: tebako-runtime-2.8.103-bun-1.4.5-windows-ucrt64.tfs
-        sha256: e3934e7e381a052be3abd58f882b1ac7bf2e36a99292405758c8c7d6d3420bce
-        blksum:
-          filename: tebako-runtime-2.8.103-bun-1.4.5-windows-ucrt64.tfs.blksum.json
-          sha256: a3c2fd631182fd05b29f8406a4e8a2e2723047e1ecec41f560474283a15ee3a2
-    release:
-      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.103
-  engine: bun
-  implementation: bun
-  default: 1.4.5-2.8.103
-# source: tamatebako/tebako-runtime-ruby
+# source: tebako-packages/metanorma, tamatebako/tebako-runtime-ruby
 - name: ruby
   kind: runtime
   engine: ruby
@@ -19660,6 +18779,887 @@ payloads:
       ref: tfs:github:tamatebako/tebako-runtime-ruby:v0.17.25-ruby4.0-macos
   default: 4.0.10-0.17.25
   implementation: mri
+# source: tebako-packages/tebako-cli
+- name: tebako-cli
+  kind: toolkit
+  versions:
+  - version: 2.8.73
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-cli-2.8.73-aarch64-linux-gnu.tfs
+        sha256: 6fee50dd7215836a36b90d917cf4d2b2c5cc833f64fb3fa0e9b2b4f070b5a03f
+      aarch64-linux-musl:
+        artifact: tebako-cli-2.8.73-aarch64-linux-musl.tfs
+        sha256: 96a81c7ae251221a4c207ac5ed401066cc30367bca8cd42e8275c8aa6689bb7d
+      aarch64-macos:
+        artifact: tebako-cli-2.8.73-aarch64-macos.tfs
+        sha256: c85ecd0be76b2a875ac71f31a9353fcd7ee78ca8da5eda77f6947e5c07c60428
+      x86_64-linux-gnu:
+        artifact: tebako-cli-2.8.73-x86_64-linux-gnu.tfs
+        sha256: 34d58658c715d6a7c36a6d04525eac93bb16c1f0df4f694b638288bfe17c538b
+      x86_64-linux-musl:
+        artifact: tebako-cli-2.8.73-x86_64-linux-musl.tfs
+        sha256: cfc068183c2aaaf0be78f54741adcf1ab89e64067e4e0d0588fae664deb5e0d7
+      x86_64-macos:
+        artifact: tebako-cli-2.8.73-x86_64-macos.tfs
+        sha256: 88aa7488ecf6d9b129e446156fdae214805284e819479cc042490ce4f35e61f4
+      x86_64-windows-ucrt:
+        artifact: tebako-cli-2.8.73-x86_64-windows-ucrt.tfs
+        sha256: 34149f100e67c2ab5ebf9cc7265e4f1c5f51b6a8fcef0fd50cc6bdd984ae81c9
+    release:
+      ref: tfs:github:tebako-packages/tebako-cli:v2.8.73
+    entrypoints:
+    - tebako
+  default: 2.8.73
+# source: tebako-packages/tebako-crypto
+- name: tebako-crypto
+  kind: toolkit
+  versions:
+  - version: 0.18.1
+    platforms:
+      aarch64-macos:
+        artifact: tebako-crypto-0.18.1-aarch64-macos.tfs
+        sha256: 107751e4cebf2a17489037ea605c429c3a6a21257b063033a5d3075e38b00b33
+      x86_64-linux-gnu:
+        artifact: tebako-crypto-0.18.1-x86_64-linux-gnu.tfs
+        sha256: f0490d3b55a2619e7ebc702015e7f517cbd6b4a8c1e40717bb73b9159f6ad7c0
+    release:
+      ref: tfs:github:tebako-packages/tebako-crypto:0.18.1-1
+    signature:
+      keyid: efc3c250f7862a48
+      asc: tebako-crypto-0.18.1-aarch64-macos.tfs.asc
+  default: 0.18.1
+# source: tamatebako/tebako-runtime-node
+- name: node
+  kind: runtime
+  versions:
+  - version: 24.21.0-2.8.22
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.22-24.21.0-linux-gnu-arm64.tfs
+        sha256: 0edbe07490038c8dff7c7cfcf598a64566c25d589f09bbf5fdf5f7a6f780a66f
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.22-24.21.0-linux-musl-arm64.tfs
+        sha256: 2cdb596e1ac1094cc4ad9da9f5a6451ca6f071a54075ba6483f3d22172a25625
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.22-24.21.0-macos-arm64.tfs
+        sha256: 9238ae9db1f1c487aee52a45299029dcf738ff4f6ef1c8f582ae9294fec4f3eb
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.22-24.21.0-linux-gnu-x86_64.tfs
+        sha256: 266624115aaed4cf3c7eef6ca368beabe3279b4b23b2c2f65945d537568a6786
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.22-24.21.0-linux-musl-x86_64.tfs
+        sha256: ddb09beeb806b5ca0bed499e1864e1bf691113f02ed8ef68214e59aeb2b435c2
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.22-24.21.0-macos-x86_64.tfs
+        sha256: aad087d1f66f74cf85b210cb9d637d5097a77ed40f53bec6d04cb7baedd1415d
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.22-24.21.0-windows-ucrt64.tfs
+        sha256: f8d869539144bfb3264c4ddbe94cc5560ddec2e683bc34c3b32a219f34709722
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.22
+  - version: 24.22.0-2.8.47
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.47-node-24.22.0-linux-gnu-arm64.tfs
+        sha256: a4b58cae45ab9bec5a7a82ba30721641103b555332aac41cd9d968960a6ff309
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.47-node-24.22.0-linux-musl-arm64.tfs
+        sha256: 5f0f452fe8a9db4c8fecf6319f622e6a51baebb501be90e55d07082c1194d2c7
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.47-node-24.22.0-macos-arm64.tfs
+        sha256: 202a0d70e0637bdaeaee6e5ef5b506c61759b222fc774ba7666b8c86b2aa5518
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.47-node-24.22.0-linux-gnu-x86_64.tfs
+        sha256: 1469069b877ea373a4607cc6d272a4d9c3650d190f84906a65eee2b129c743ea
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.47-node-24.22.0-linux-musl-x86_64.tfs
+        sha256: 56f5aacdbff088d9ebdf8e9655e9a146c83bbeb43e23534cca87d089adfe6377
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.47-node-24.22.0-macos-x86_64.tfs
+        sha256: dfee805861130be3024f8277a5705f344cbfa6a56eea76e9529cccdcfc0fa64c
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.47-node-24.22.0-windows-ucrt64.tfs
+        sha256: dbc6795799f01e50f9c4d1e8087c923ae458f47558d3b3263da08ac964421da3
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.47
+  - version: 24.22.0-2.8.48
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.48-node-24.22.0-linux-gnu-arm64.tfs
+        sha256: 3b600b507e7c9f317b198c45fc20f997b77033a32f0d0d38032c9f2ce7820cbb
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.48-node-24.22.0-linux-musl-arm64.tfs
+        sha256: 87166049671b2a91a98687b56a1b1e2016566a905edb6f11e768d55a567bc4fe
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.48-node-24.22.0-macos-arm64.tfs
+        sha256: 541bf1d80debdadb0002583feb93ea0eac75b87a39e2384812fa285522fec3e6
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.48-node-24.22.0-linux-gnu-x86_64.tfs
+        sha256: 127777b53d7b167f8c9f723176204d7278eb4175269332b573b505f2618eed4c
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.48-node-24.22.0-linux-musl-x86_64.tfs
+        sha256: e079a5891001391a6a42806c529907354a89bd4a421ada030674c19418cb838d
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.48-node-24.22.0-macos-x86_64.tfs
+        sha256: 7d4c5f8ada10f8c711d9950cac7a0c9de1dc5dbb4c63d35ce5fa8592902f00f9
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.48-node-24.22.0-windows-ucrt64.tfs
+        sha256: fca112872ae49baf3a0650224863fe18de8a04b124fb14fa5bfb96b604aec1d9
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.48
+  - version: 24.22.0-2.8.49
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.49-node-24.22.0-linux-gnu-arm64.tfs
+        sha256: 258350df400fc467e9a4e0c83224e7cd7c8e7e07bc716b65fe25b9d095fdedc1
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.49-node-24.22.0-linux-musl-arm64.tfs
+        sha256: d7f31c43690e61f2ad90084bb9777e45a089b1c12f515d284430737a6b8320e2
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.49-node-24.22.0-macos-arm64.tfs
+        sha256: 98b753678801a80e3b9610937d7e987a33f2a34d07ac623fbac510034fe07825
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.49-node-24.22.0-windows-ucrt-arm64.tfs
+        sha256: c871e4be2be0284122a4ca28730ffcd836be5654726fce67bdfa9d4c894270dc
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.49-node-24.22.0-linux-gnu-x86_64.tfs
+        sha256: 868137bcdf6ade6167d5641026c544b1f5998784bb5daec2bd4090a7d2ca5b58
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.49-node-24.22.0-linux-musl-x86_64.tfs
+        sha256: 4eebc6298d6559216f560685f5e2fa7835a47b7b7615bde0b6f2dcc6ed2a37a4
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.49-node-24.22.0-macos-x86_64.tfs
+        sha256: 8adc20dc771c4efaedebf8043cbc53aa54190c461bd55870c59883e5fae13002
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.49-node-24.22.0-windows-ucrt64.tfs
+        sha256: 147bdd2bb083324141be12bdeab81cc58a740494255f70f4fcec4b6d1884c062
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.49
+  - version: 24.22.0-2.8.55
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.55-node-24.22.0-linux-gnu-arm64.tfs
+        sha256: 55b5e816797446b1e40f1f74a367a392cf6ac3c72d7e4be9a76199eab242af41
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.55-node-24.22.0-linux-musl-arm64.tfs
+        sha256: 03265c0b115cd43826fcca44faec4faccd2c5d50b7d418e62d2c5bdebc87a37e
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.55-node-24.22.0-macos-arm64.tfs
+        sha256: 415b6fcde2e4ca2f9b3dbfeb19b0b2efa66725bc71ceda1bb8451f2f4e7da5a6
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.55-node-24.22.0-windows-ucrt-arm64.tfs
+        sha256: 72fa84d5c15a0e640461b0d5d00f71282fdb225d12f8a69fa74d8ff6c2478ef8
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.55-node-24.22.0-linux-gnu-x86_64.tfs
+        sha256: d66c176bfb0fe1d5db141f3e3f2b865bfd061c2c6c773d04cde7f2dda846c99a
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.55-node-24.22.0-linux-musl-x86_64.tfs
+        sha256: bd5835cc605f852691078d4673243b88ea9f5e7672ed6f93089e1bfabee538b2
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.55-node-24.22.0-macos-x86_64.tfs
+        sha256: 7aa8907649043e6efa44c50d33886316de46d22f1fa5f2030b83ae270c5768a8
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.55-node-24.22.0-windows-ucrt64.tfs
+        sha256: 47b1007f562da3e9d262508b0dccc8ce0955ad0fa15c235d2ed24643a1fd3d2d
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.55
+  - version: 24.22.1-2.8.57
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.57-node-24.22.1-linux-gnu-arm64.tfs
+        sha256: f62ebe318c880a8d5e27a912c3987def0fe89b925d4acf12aca810856f57beb0
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.57-node-24.22.1-linux-musl-arm64.tfs
+        sha256: 35182f67eb36d06756f5e74de72f617757adec5580bf913d7a20b1619255e490
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.57-node-24.22.1-macos-arm64.tfs
+        sha256: fa34c147ca5c2576bb15bc1ac19d9530246b38d117137a6dfade74901d335298
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.57-node-24.22.1-windows-ucrt-arm64.tfs
+        sha256: 2a8fc6cb33b7c1dadc3085e8072b7f81f11ecaa3aa1f87a6fbc28167cd244519
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.57-node-24.22.1-linux-gnu-x86_64.tfs
+        sha256: 767df26aaaba4a059eb7b76f9c7dbeb70fbcf0a4b13b1146bd6a254eca6d7b44
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.57-node-24.22.1-linux-musl-x86_64.tfs
+        sha256: 046f479b2967b76eac612862642ed4abc89d653688ee8460af7d6a38465e4bae
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.57-node-24.22.1-macos-x86_64.tfs
+        sha256: ded4aee7622a4a481203ec8d1c538dc191816230428cb315cc82e733c08bddae
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.57-node-24.22.1-windows-ucrt64.tfs
+        sha256: 131afe300b2e5fbf466c5879318cf25fbc14b1617f1efb9c9744a8b167fab6ea
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.57
+  - version: 24.22.1-2.8.58
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.58-node-24.22.1-linux-gnu-arm64.tfs
+        sha256: c579529c7205ef49095a12c19f9b025801b4bad79ae69baefade3ff64c0dba23
+        blksum:
+          filename: tebako-runtime-2.8.58-node-24.22.1-linux-gnu-arm64.tfs.blksum.json
+          sha256: 78a15505815644977e2f94ac7cb80c9efe2857eddbcad942224d2527ab8c4b7a
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.58-node-24.22.1-linux-musl-arm64.tfs
+        sha256: aa17cc05777dcf73c0eb40aba01cedc3c949675cb9bec18f99165d12db7a802e
+        blksum:
+          filename: tebako-runtime-2.8.58-node-24.22.1-linux-musl-arm64.tfs.blksum.json
+          sha256: 941e6b9abe756ff222cf31d71d51257e7dc72ca59ed1f5f6b85d59d60227a336
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.58-node-24.22.1-macos-arm64.tfs
+        sha256: 788d4942a7fb0adad2ceb6755ef5e494c4e947facb57bbf495234b545cb518d8
+        blksum:
+          filename: tebako-runtime-2.8.58-node-24.22.1-macos-arm64.tfs.blksum.json
+          sha256: 951ce7eb99b183a284514a302b96e656a30c02259d0d983f3b43ed063c6f1c5a
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.58-node-24.22.1-windows-ucrt-arm64.tfs
+        sha256: 5211ea2810ad75016ddfd69247f4c4bdeb0ecaeeabeda1181b75d569a176b09a
+        blksum:
+          filename: tebako-runtime-2.8.58-node-24.22.1-windows-ucrt-arm64.tfs.blksum.json
+          sha256: 0d121475cf69b58c42ace522d21235284a0c1e249d3a186048f72ffdddab2b59
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.58-node-24.22.1-linux-gnu-x86_64.tfs
+        sha256: 25ef00426af2f8a9c18dacfb4254ba41126b08d869fabaa49351db9a34689d8c
+        blksum:
+          filename: tebako-runtime-2.8.58-node-24.22.1-linux-gnu-x86_64.tfs.blksum.json
+          sha256: 8cdfc2ec74454f3bf224a2ca1e9b888f3161b11a6a508bd449599f4e36ddf52f
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.58-node-24.22.1-linux-musl-x86_64.tfs
+        sha256: c2daa5d0bf6c027964781a50bc6838e1d9eaafea5b42b9a6a913c0f9eaae7341
+        blksum:
+          filename: tebako-runtime-2.8.58-node-24.22.1-linux-musl-x86_64.tfs.blksum.json
+          sha256: 7c798021dbfb5b26034f1624daac28f8c0ba2fb5776e14ee32a112c95b9caffe
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.58-node-24.22.1-macos-x86_64.tfs
+        sha256: 86e4ea755ab380ac40c857a1f4351c3f392b84c5b4289b2779b85f69d063a80e
+        blksum:
+          filename: tebako-runtime-2.8.58-node-24.22.1-macos-x86_64.tfs.blksum.json
+          sha256: 9ba8be9f559f3f71e2aab349965426a051b8d05093d73e3187f6d800d5e05557
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.58-node-24.22.1-windows-ucrt64.tfs
+        sha256: 3c4686a3986617d97582ec8d2e5319bd135e63272b94125498a221a3e8358776
+        blksum:
+          filename: tebako-runtime-2.8.58-node-24.22.1-windows-ucrt64.tfs.blksum.json
+          sha256: 0bd8dba6160286de323a8edff40d2e7e0401cbf8b57ddc46db2fa803c8c963aa
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.58
+  - version: 24.22.1-2.8.64
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.64-node-24.22.1-linux-gnu-arm64.tfs
+        sha256: 90739333ffa8e522384e00ab2b3b6c0a3ba9acb5b3d614dc4b2b7c7cd793b321
+        blksum:
+          filename: tebako-runtime-2.8.64-node-24.22.1-linux-gnu-arm64.tfs.blksum.json
+          sha256: 411ae19105efd9508d7e75855be2029a8c240e1383ee9fd35f8be7786f21d898
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.64-node-24.22.1-linux-musl-arm64.tfs
+        sha256: e795aea3db9dbeb1f8f1ae2c148b37e0456fc4669d361b120482fa7c4482a47c
+        blksum:
+          filename: tebako-runtime-2.8.64-node-24.22.1-linux-musl-arm64.tfs.blksum.json
+          sha256: a85527b73f46917cba1ebcb3c73029cdce7bbf339437e4231daee6e1d00c831a
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.64-node-24.22.1-macos-arm64.tfs
+        sha256: 656ed83f43092eeb6891f1711f3ddbf3a0e8de970ee374ff3c8cad725e9ea49e
+        blksum:
+          filename: tebako-runtime-2.8.64-node-24.22.1-macos-arm64.tfs.blksum.json
+          sha256: ade7283927e43eae7b58913d7238110e18c80d7762c9e0008eb5a0a11d3d5e1a
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.64-node-24.22.1-windows-ucrt-arm64.tfs
+        sha256: ff3e39afed0667bc55f0d0a109f410f4babfd4e494e7f964f178ff7bedbae6d4
+        blksum:
+          filename: tebako-runtime-2.8.64-node-24.22.1-windows-ucrt-arm64.tfs.blksum.json
+          sha256: 93307b24602d107527a92346f1d0b0e63933d2057e86bf2dd6afebff88b786fa
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.64-node-24.22.1-linux-gnu-x86_64.tfs
+        sha256: 9cc6b234ec10d577c120c3f29d2d1c755ce1ceb3c3c9cf5ce56a1650c5595e2c
+        blksum:
+          filename: tebako-runtime-2.8.64-node-24.22.1-linux-gnu-x86_64.tfs.blksum.json
+          sha256: d74a0cb2aeb4fd603232b5fbf3aa95819a7677463a66fdb52e5d02a94f6c8020
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.64-node-24.22.1-linux-musl-x86_64.tfs
+        sha256: d959b96ae1cbd217abb48b9a456f0c890de4f58ff36430211c7e6c9ad28d642c
+        blksum:
+          filename: tebako-runtime-2.8.64-node-24.22.1-linux-musl-x86_64.tfs.blksum.json
+          sha256: fabb43e473bbc4b68eae485a60cf6f2ba6f6dd8fef3627c67d71b26b34eadac9
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.64-node-24.22.1-macos-x86_64.tfs
+        sha256: cbd5e41747298d82452daad634a0b1dfa4a42a23bc580b7ef6169ac05b9d1afb
+        blksum:
+          filename: tebako-runtime-2.8.64-node-24.22.1-macos-x86_64.tfs.blksum.json
+          sha256: 1994deee8a65a279f9debc1a6fee81bd30bb13df102e74622be263bd36a01525
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.64-node-24.22.1-windows-ucrt64.tfs
+        sha256: 93668e48b3107e046bd855edf8a2fd7fdb824931d0ef76ad6cdfeedd86c29ec0
+        blksum:
+          filename: tebako-runtime-2.8.64-node-24.22.1-windows-ucrt64.tfs.blksum.json
+          sha256: f495ed75ade67083d3080fa8ffb080299c380ab1e1e3803a1b64a221260193ba
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.64
+  - version: 24.22.2-2.8.75
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.75-node-24.22.2-linux-gnu-arm64.tfs
+        sha256: 32ab250bb923f113afd10d79e55d4cae1d6ac43afb439f6342b0a14fe23e3700
+        blksum:
+          filename: tebako-runtime-2.8.75-node-24.22.2-linux-gnu-arm64.tfs.blksum.json
+          sha256: 540dd71375f5b09f2c4f39b728831836a873a77203b726c90e1cc30aad3e45b6
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.75-node-24.22.2-linux-musl-arm64.tfs
+        sha256: 16c8f39229e4d8de7319a87afcf9aad6142417b01ac5b9a6903cf7c8fe6ea687
+        blksum:
+          filename: tebako-runtime-2.8.75-node-24.22.2-linux-musl-arm64.tfs.blksum.json
+          sha256: 6157c278e75c5ce0a5d2b6ff5f64d3cc29c608fe1827041f01a8386aaedf789a
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.75-node-24.22.2-macos-arm64.tfs
+        sha256: 352d7b964e8d5258817ae7431e774532c1be691c3fa55449e00d8db81ed51c5f
+        blksum:
+          filename: tebako-runtime-2.8.75-node-24.22.2-macos-arm64.tfs.blksum.json
+          sha256: 80221a71881826254a7ea7a37fc98b2262df2d2a2b8477b9abf96ded4d992fc3
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.75-node-24.22.2-windows-ucrt-arm64.tfs
+        sha256: eb00cb2fa149d31d763bf24791596a3e67d610a421cc4356714e0f3aa8a5d98c
+        blksum:
+          filename: tebako-runtime-2.8.75-node-24.22.2-windows-ucrt-arm64.tfs.blksum.json
+          sha256: b207360e70843dacd0b1456799894ba01919a98ecd23a47a3e97f32359b20e4c
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.75-node-24.22.2-linux-gnu-x86_64.tfs
+        sha256: 72e0f585b741e63c2232c690fb884a675b9306ed2875c1a84847e3d0c16819ed
+        blksum:
+          filename: tebako-runtime-2.8.75-node-24.22.2-linux-gnu-x86_64.tfs.blksum.json
+          sha256: f3de3124e5525b54838b85769d10ae75840ce5cf9a49d475a1f290b146a363b6
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.75-node-24.22.2-linux-musl-x86_64.tfs
+        sha256: 94c40948ced5879d3ced0d153370a2ccdf1fd024d1b042ee8e921d74786d4416
+        blksum:
+          filename: tebako-runtime-2.8.75-node-24.22.2-linux-musl-x86_64.tfs.blksum.json
+          sha256: e61085c060b71eb5753cc97d5e0d7b89d632a0d051d2ce35b36208a641eaad68
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.75-node-24.22.2-macos-x86_64.tfs
+        sha256: 36332490f056d1b33f491e18a3db6f59646287c64ec03ba80bf77a456b9655f9
+        blksum:
+          filename: tebako-runtime-2.8.75-node-24.22.2-macos-x86_64.tfs.blksum.json
+          sha256: 6790e2adbcf86c0849ba24400e0ed2e0b561913b12c9f0f33fa4269ccfe6a15f
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.75-node-24.22.2-windows-ucrt64.tfs
+        sha256: b2faadbb760a639f8028c401747b2006a22a58df5c0fb108134eb83336881a17
+        blksum:
+          filename: tebako-runtime-2.8.75-node-24.22.2-windows-ucrt64.tfs.blksum.json
+          sha256: e0d9f91737dd06b3c9a89b70ca4cc15f60e792aaed8a7d5f61f6f709b23df1ac
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.75
+  - version: 24.22.3-2.8.102
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.102-node-24.22.3-linux-gnu-arm64.tfs
+        sha256: 56b93f797e5d6a6c61367e866bac00a31d4551336261c89ad5798532f4fb57c4
+        blksum:
+          filename: tebako-runtime-2.8.102-node-24.22.3-linux-gnu-arm64.tfs.blksum.json
+          sha256: 837552f646a151b062a06f04f3884cbf7e333307b533a6c3a246b97179940f49
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.102-node-24.22.3-linux-musl-arm64.tfs
+        sha256: 7d5d85e79746f39539bd5aa67db3c0cf86da8358eabee4a7a0da8dc51a8ff161
+        blksum:
+          filename: tebako-runtime-2.8.102-node-24.22.3-linux-musl-arm64.tfs.blksum.json
+          sha256: 4c4525d3fbca6f0a13b8e33aaacb9ad1b4f4d22f7a558ac17d1b8c7f00385c00
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.102-node-24.22.3-macos-arm64.tfs
+        sha256: d01b1de9bbdaed19bd94a1c530ff08a0f3368501679bf1b0540f07d14b6011fa
+        blksum:
+          filename: tebako-runtime-2.8.102-node-24.22.3-macos-arm64.tfs.blksum.json
+          sha256: 6a129e2d2f62d2785f9aaa0a9f357f10185cce80ad9971d9d1933b82f5345c9c
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.102-node-24.22.3-windows-ucrt-arm64.tfs
+        sha256: 0def41a60f79692919f0cc32cdd1cf738ef2cd3c3d22a967ed6395d90ff99a37
+        blksum:
+          filename: tebako-runtime-2.8.102-node-24.22.3-windows-ucrt-arm64.tfs.blksum.json
+          sha256: 68b9984460315fc7aa58a4d02452f462781283d92c8f59162d2361e81585310b
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.102-node-24.22.3-linux-gnu-x86_64.tfs
+        sha256: e144cea68eef3e25e98d180d69179e397377da469f6397ca9d79cd8f6003bd0e
+        blksum:
+          filename: tebako-runtime-2.8.102-node-24.22.3-linux-gnu-x86_64.tfs.blksum.json
+          sha256: ec545ec194baeda93a2cc655b7578aa680cbc7c39fa430f1129fa697aef80886
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.102-node-24.22.3-linux-musl-x86_64.tfs
+        sha256: 32ac23576570d8059f798471533f5377a5cca733aa6c52790938a25a60c6ede6
+        blksum:
+          filename: tebako-runtime-2.8.102-node-24.22.3-linux-musl-x86_64.tfs.blksum.json
+          sha256: b31146d23063745575471a807dbea1ae4194d17dbeca3929274fc6476c6b4d16
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.102-node-24.22.3-macos-x86_64.tfs
+        sha256: 485c67c3758e2e9be21b173b76211c54efc6cf67c9d6a1da5c12900f3ddd4d9c
+        blksum:
+          filename: tebako-runtime-2.8.102-node-24.22.3-macos-x86_64.tfs.blksum.json
+          sha256: 0d7e90e9213c487b82bd3493020b4f0b654243c14ac34f58c51166fae543f751
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.102-node-24.22.3-windows-ucrt64.tfs
+        sha256: b14341d06bc7b3ead746663bcc4eeed9efcc3b5a85a8b5cbc9eeebe50fb519f0
+        blksum:
+          filename: tebako-runtime-2.8.102-node-24.22.3-windows-ucrt64.tfs.blksum.json
+          sha256: 474666ac31fa9ee94a0f6ad02d020ddd72c4b9b47fed785a0cd49723eded8708
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.102
+  - version: 24.24.0-2.8.103
+    implementation: node
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.103-node-24.24.0-linux-gnu-arm64.tfs
+        sha256: 21e5eb1dfd01d054c1dd71ec4a9d7249b36f57cff466b8b4666a18e78e9e3920
+        blksum:
+          filename: tebako-runtime-2.8.103-node-24.24.0-linux-gnu-arm64.tfs.blksum.json
+          sha256: ac368c43510f235fbfa4e4ec3009c44721ec0bb51f48e4a8ae823c9a8b85fbec
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.103-node-24.24.0-linux-musl-arm64.tfs
+        sha256: b8f0487e00e0df600582e6d6e2a0e406a45baf29f97e2ef99814c7ebbacdff23
+        blksum:
+          filename: tebako-runtime-2.8.103-node-24.24.0-linux-musl-arm64.tfs.blksum.json
+          sha256: 34a3604c5c403168bc0ae90d7d5bda922225ed7b0c6487e15b11ef7dd45fc54a
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.103-node-24.24.0-macos-arm64.tfs
+        sha256: b0879d29567665ff45b17320c6fadd1c84054530d9b31bc2d2358ea13e851847
+        blksum:
+          filename: tebako-runtime-2.8.103-node-24.24.0-macos-arm64.tfs.blksum.json
+          sha256: a4c4ab9dd58766da94af2c75663f850825adc1d62e619c8e6f5bf47cb0f076dd
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.103-node-24.24.0-windows-ucrt-arm64.tfs
+        sha256: 00a3e7b0489d4bcab6d84ccdb91a75a073206288fab69ab302a49f57f7042742
+        blksum:
+          filename: tebako-runtime-2.8.103-node-24.24.0-windows-ucrt-arm64.tfs.blksum.json
+          sha256: e84e5af0b0bc40fac134607723271b4c31ea59c14164f06efb134c6e9c622557
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.103-node-24.24.0-linux-gnu-x86_64.tfs
+        sha256: 66b3003813b62e88a708db93bdef799039c382734cba74652d9b891fb753aa70
+        blksum:
+          filename: tebako-runtime-2.8.103-node-24.24.0-linux-gnu-x86_64.tfs.blksum.json
+          sha256: 2f7ede59fbae7de702a9bfb4653480794e20fe7f9e1b290c996314d9f0ecd2a9
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.103-node-24.24.0-linux-musl-x86_64.tfs
+        sha256: 3d01d557878bb31547f5afbcc49e1983f82f7bf5bc10265024eb0e2ca7dcbd87
+        blksum:
+          filename: tebako-runtime-2.8.103-node-24.24.0-linux-musl-x86_64.tfs.blksum.json
+          sha256: 44a150e4d0b94b7154f3f29434f0b417e0b0f4c30e5920e88e3356dc27d7bb4d
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.103-node-24.24.0-macos-x86_64.tfs
+        sha256: 1d6b15fc3e3941d54e4a2935776c91822a0c6a8cfb6ca048cac7b6cf3c15cdc3
+        blksum:
+          filename: tebako-runtime-2.8.103-node-24.24.0-macos-x86_64.tfs.blksum.json
+          sha256: ffd5962f28ce6fa93250197d34385660605664e2a15ff7af521c8d55cc6a02b3
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.103-node-24.24.0-windows-ucrt64.tfs
+        sha256: 3d1f720c33bedff3d0acc49e5522bf4f1a7c971741c1e7e4c8adc26619f5ec55
+        blksum:
+          filename: tebako-runtime-2.8.103-node-24.24.0-windows-ucrt64.tfs.blksum.json
+          sha256: 5e0d761533dfd721d2660c8d3cb50d50a91bfdf2e58bed9c697901566820309f
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-node:v2.8.103
+  engine: node
+  default: 24.24.0-2.8.103
+# source: tamatebako/tebako-runtime-bun
+- name: bun
+  kind: runtime
+  versions:
+  - version: 1.4.2-2.8.22
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.22-1.4.2-linux-gnu-arm64.tfs
+        sha256: 40f1c68b496f48bd8db9168464bca6a9b34f6940a610890369292a72e0837920
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.22-1.4.2-macos-arm64.tfs
+        sha256: b8dcd15ae7cc9f5c0b42af665d00037364f9d47e0b0eea78a846f1d7a52efda9
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.22-1.4.2-linux-gnu-x86_64.tfs
+        sha256: fb48f664b0f59990a94673a3154ee7fda65849a7fd87c4c4a287f5490d873b63
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.22-1.4.2-macos-x86_64.tfs
+        sha256: 4f1cd2a85613b5504022671368ae91a8facc2aec5fe6c25312f181d82674a1cf
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.22-1.4.2-windows-ucrt64.tfs
+        sha256: 2ab15779b27cebdf2d1ea6a6129cab1258ff0a57ffca72c039e03cc0c23628ec
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.22
+  - version: 1.4.3-2.8.47
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.47-bun-1.4.3-linux-gnu-arm64.tfs
+        sha256: ee9c041404877c84966d0d887ce2b49c0f51f129c5e273328ab022e00ff90a23
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.47-bun-1.4.3-linux-musl-arm64.tfs
+        sha256: d8d755af34eab83e6f8cedcd691463d27ec2aff1c492bca9817f232a17544335
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.47-bun-1.4.3-macos-arm64.tfs
+        sha256: c31a08259265e3578b30e3665fdf1d466af6d71eec6f6dc5c5b0bfc9c1c220d3
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.47-bun-1.4.3-linux-gnu-x86_64.tfs
+        sha256: 6342e56c6fbf8dff9ecd3da37f35b41374ecdf41f49cc538fe62e6d9297b24e2
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.47-bun-1.4.3-linux-musl-x86_64.tfs
+        sha256: 4d83f73b863a7d1c0e8368ccb2ff0a4b4e57f16fb3ef25510a7b3dce7a6c299e
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.47-bun-1.4.3-macos-x86_64.tfs
+        sha256: 38681cf2c99e2c353ebf8bd08a17fc327e48f1926ee2ea0055b4954f73ac9446
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.47-bun-1.4.3-windows-ucrt64.tfs
+        sha256: b364262485b8be867bcb8d3125601c83542b0c5fa8b1ffb4eb7751da758a4d28
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.47
+  - version: 1.4.3-2.8.50
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.50-bun-1.4.3-linux-gnu-arm64.tfs
+        sha256: 7853d770e38344ff420f90010879e765a240cfd9f14d08386d5938bb5d36ea28
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.50-bun-1.4.3-linux-musl-arm64.tfs
+        sha256: c62da55c92538c68556013ba16f64e358abbe1db30e349b0e553e99d5fbfe49f
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.50-bun-1.4.3-macos-arm64.tfs
+        sha256: 601816bbcb6787ebd1f312c3122d9f12cba692dee560a02e93863382ee93bae0
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.50-bun-1.4.3-windows-ucrt-arm64.tfs
+        sha256: a946308f9a5ce01145e12970ebdae4ca57972dc433061333def00b0b750b0072
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.50-bun-1.4.3-linux-gnu-x86_64.tfs
+        sha256: 460be70fa468dae4e21bbf74c67a59bb6244efbf1fbbd724bfd90221fd17bd09
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.50-bun-1.4.3-linux-musl-x86_64.tfs
+        sha256: 24f06f8b4eb7adbe9360ff46f7279f45d5c8f7120519f56824286bc11066a252
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.50-bun-1.4.3-macos-x86_64.tfs
+        sha256: '09fb9fa256e958fa676cc3a8093a5a3350fb519944d7af60598a41e10f5d3073'
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.50-bun-1.4.3-windows-ucrt64.tfs
+        sha256: 3f8eb8c01f2f56c999064739f8fb981387f0209c0b215ad30924140dbaee7f96
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.50
+  - version: 1.4.3-2.8.55
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.55-bun-1.4.3-linux-gnu-arm64.tfs
+        sha256: 8de637f904b661ca3c80e567ae4db7b22d29e83c2b44bbb3720c65e62bb71b0d
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.55-bun-1.4.3-linux-musl-arm64.tfs
+        sha256: c2018d6dcae85cf3ac6ba0dfc5ed09d88308bfe7426b662ee30ee6d21da6f17d
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.55-bun-1.4.3-macos-arm64.tfs
+        sha256: 37495b8ef91ecaff00a771d920d7d45a437e71fce02b2791c263163e5954a907
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.55-bun-1.4.3-windows-ucrt-arm64.tfs
+        sha256: 51f1b9063ab718000c442d235c781cd5a2e8b5cbecc19c4d10a6446829adbe46
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.55-bun-1.4.3-linux-gnu-x86_64.tfs
+        sha256: 7729b7c4aa887dde8d89bcd4e26f8ce0a32e46e896c8dbaf91e39ad1c86c5f25
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.55-bun-1.4.3-linux-musl-x86_64.tfs
+        sha256: bcfb9aa0d9eca1462d6c7245c492e41d372460d8fbc2acd04833223d37b49dac
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.55-bun-1.4.3-macos-x86_64.tfs
+        sha256: 8fcbbcf5762abd8b60d4a549bea7fc67c8223d22a81363b7a816568ff2e51e59
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.55-bun-1.4.3-windows-ucrt64.tfs
+        sha256: c35215414b793f7f8db1cf37a6d11ed13cf90374885684daf40f975fd28ad99b
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.55
+  - version: 1.4.4-2.8.57
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.57-bun-1.4.4-linux-gnu-arm64.tfs
+        sha256: 9e3afaafbc4b33202e1edb6f9b8f09632320f39de657b9b3ce3e3f7bf2c0c9bc
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.57-bun-1.4.4-linux-musl-arm64.tfs
+        sha256: af61ad12be7458cf7cb6730c3e7ff0868e79622911d5b7c540020b375a58d09c
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.57-bun-1.4.4-macos-arm64.tfs
+        sha256: 427f5d7b741c2a2835e2f8979eec834e163dea6626089768e3d4899ff1571e9d
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.57-bun-1.4.4-windows-ucrt-arm64.tfs
+        sha256: 9c379a4f60aadfda8ce179a31af7bc0d6bf13cf399eb4caa573be5e6963042c8
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.57-bun-1.4.4-linux-gnu-x86_64.tfs
+        sha256: 5f5c1b28a5cecb89772330e79d2ca5e2090ab33781348c2059066c7c6491bcd1
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.57-bun-1.4.4-linux-musl-x86_64.tfs
+        sha256: 0702f828ba834f57c28c34529b1899bb25e9e9deec7cddec68e5e07dea9e141a
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.57-bun-1.4.4-macos-x86_64.tfs
+        sha256: f57ec7704f938b042c2410cf27505fe7d0a273bf21df312bee9de2b784bdc01a
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.57-bun-1.4.4-windows-ucrt64.tfs
+        sha256: e45bb530f83626ec114466eff9d6406248ee5cd2a0a041e829e705335bafa74e
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.57
+  - version: 1.4.4-2.8.58
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.58-bun-1.4.4-linux-gnu-arm64.tfs
+        sha256: 4a9c06b379a3dac819f819d299e797910104a0b112941fd184094eb3f53fe219
+        blksum:
+          filename: tebako-runtime-2.8.58-bun-1.4.4-linux-gnu-arm64.tfs.blksum.json
+          sha256: 9da2c458ef2cbd42752bcc0962cb585e3e925b9d085f3029be48ef72a69175f2
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.58-bun-1.4.4-linux-musl-arm64.tfs
+        sha256: 47faf27cd7c3d3e27340e7fb06d5e1b8289b5938376480a414c6804fb41c0d48
+        blksum:
+          filename: tebako-runtime-2.8.58-bun-1.4.4-linux-musl-arm64.tfs.blksum.json
+          sha256: 969332d1b1caa504f26e174ef5639fbb9d4273bf059bef9a01911048259453d4
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.58-bun-1.4.4-macos-arm64.tfs
+        sha256: 38e81abcabd450e30aa44cbc368427f523a40c342a2542186475e87289c78099
+        blksum:
+          filename: tebako-runtime-2.8.58-bun-1.4.4-macos-arm64.tfs.blksum.json
+          sha256: 64ba91a190554498a79a94876c1daedf60a752d586a3eb58ff3795419acba4e7
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.58-bun-1.4.4-windows-ucrt-arm64.tfs
+        sha256: daae2db8ceb488ad767a25b72f9fb6ebb43d51d7a474184a20369b6c1ab28c86
+        blksum:
+          filename: tebako-runtime-2.8.58-bun-1.4.4-windows-ucrt-arm64.tfs.blksum.json
+          sha256: 50789e2ebf5b37982fa65d793e8b5faa65c4a70989fb767c58927dbf5ab5da28
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.58-bun-1.4.4-linux-gnu-x86_64.tfs
+        sha256: 8bc3b83725cd726d461decbaf2b7f7bebb7ee6ff15e58e0fd1f66d87e44b04ac
+        blksum:
+          filename: tebako-runtime-2.8.58-bun-1.4.4-linux-gnu-x86_64.tfs.blksum.json
+          sha256: ac4cd00062e525ff7eec61e7ca4266e34e91bd6852fbeaf69eedd34c8a5a3376
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.58-bun-1.4.4-linux-musl-x86_64.tfs
+        sha256: 22b206536ed613ac1be8aeba86f218764defaa98eb20e343c5f217396148ce24
+        blksum:
+          filename: tebako-runtime-2.8.58-bun-1.4.4-linux-musl-x86_64.tfs.blksum.json
+          sha256: 921147461b22a25f8cdcbf5c4b61854f861f71d72916d7cbddc17af7b0705336
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.58-bun-1.4.4-macos-x86_64.tfs
+        sha256: 93ad3baeea0b5d4ad206b9a7bd689d23c66decce95d588e34b9c2ef3468650c1
+        blksum:
+          filename: tebako-runtime-2.8.58-bun-1.4.4-macos-x86_64.tfs.blksum.json
+          sha256: fb6c7fe552dcf02620e906b641eb1c15457553a2590fcab99d4a63344c05afc3
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.58-bun-1.4.4-windows-ucrt64.tfs
+        sha256: 5b02856c53070a31c9c178c9241a1efda684a42cdfcdf9f7f4e59476854ae08f
+        blksum:
+          filename: tebako-runtime-2.8.58-bun-1.4.4-windows-ucrt64.tfs.blksum.json
+          sha256: c7344eaf78782862a98b5ed49a9a42da3dc84c3705030e5e1d665f615064e9bf
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.58
+  - version: 1.4.4-2.8.65
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.65-bun-1.4.4-linux-gnu-arm64.tfs
+        sha256: ad4283496eff600fcd71c3d47b808f82a568175f16a1c553b17bb351f82e240c
+        blksum:
+          filename: tebako-runtime-2.8.65-bun-1.4.4-linux-gnu-arm64.tfs.blksum.json
+          sha256: 9a86a2c6e404af84adf14c0de8103e5eccb1365e62ce9d88e28b51d4293dfa3b
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.65-bun-1.4.4-linux-musl-arm64.tfs
+        sha256: a2e222995591cd6c88d393731ac012946f9522bfb9044a850c735985cacc6a09
+        blksum:
+          filename: tebako-runtime-2.8.65-bun-1.4.4-linux-musl-arm64.tfs.blksum.json
+          sha256: '094ec1093364541c7740936269cf6028d34683ae522a7d47258f541781666d97'
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.65-bun-1.4.4-macos-arm64.tfs
+        sha256: 9581e7a9c4016e1e6ab11c194f361abe773de0c7a416601eabd383f35ce13aa5
+        blksum:
+          filename: tebako-runtime-2.8.65-bun-1.4.4-macos-arm64.tfs.blksum.json
+          sha256: 9f89dd1dccd7bcd552806054b305b3e4cc1fceb63f1c109618dc729ad00605d0
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.65-bun-1.4.4-windows-ucrt-arm64.tfs
+        sha256: 4d04867e5ded0a5df87f8475e95640bf49616eb41005cfa0f1bc816f17339140
+        blksum:
+          filename: tebako-runtime-2.8.65-bun-1.4.4-windows-ucrt-arm64.tfs.blksum.json
+          sha256: 89a5b9e17ac1f3e029d4c6e3a63195a6d896f308953e6d630c2951a6e9f4e21b
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.65-bun-1.4.4-linux-gnu-x86_64.tfs
+        sha256: '091d6891c42445dc9ec600235b052faa8cf462c3a2b1a5c74a57542192479e46'
+        blksum:
+          filename: tebako-runtime-2.8.65-bun-1.4.4-linux-gnu-x86_64.tfs.blksum.json
+          sha256: 243ff41e69c34f0666c5a1a273cb74dbb75611387956b57503a0c33b42288fcf
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.65-bun-1.4.4-linux-musl-x86_64.tfs
+        sha256: 5de9c5fe7da2a2e8b3c066736792eefbd6a783396cd31ede9c3a83ae43c0e423
+        blksum:
+          filename: tebako-runtime-2.8.65-bun-1.4.4-linux-musl-x86_64.tfs.blksum.json
+          sha256: 5c861fe4fab2f4695e9783967af3eae99c5899b32193b6b77a19b05332f701b7
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.65-bun-1.4.4-macos-x86_64.tfs
+        sha256: aa1a98d71277017a8629cbf0c6cc5eaf95490b19f4fb3192a99f726ea0a96cef
+        blksum:
+          filename: tebako-runtime-2.8.65-bun-1.4.4-macos-x86_64.tfs.blksum.json
+          sha256: f57909d84d351e97b26b9d26bdfafe1af69ad0bdc79c202d5f361c1bae2d24e6
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.65-bun-1.4.4-windows-ucrt64.tfs
+        sha256: 586a98a70b0ed3b4b2afb5b9a6a0ad3b5f2e2782396abfc1748b0b3701a66a0e
+        blksum:
+          filename: tebako-runtime-2.8.65-bun-1.4.4-windows-ucrt64.tfs.blksum.json
+          sha256: ac817fc7d31167cca696c7cb762f5e943286f72d06fb841281662fd4da3c227f
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.65
+  - version: 1.4.4-2.8.75
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.75-bun-1.4.4-linux-gnu-arm64.tfs
+        sha256: 17c763e129bdfef0e378b08bbdb05d3c8f3d1c42c605918ced01a2950fa0786c
+        blksum:
+          filename: tebako-runtime-2.8.75-bun-1.4.4-linux-gnu-arm64.tfs.blksum.json
+          sha256: 826e06770943380065229385a4a196d5d3924638e9bb647ded8095754f213563
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.75-bun-1.4.4-linux-musl-arm64.tfs
+        sha256: 7d6d3d1ff0707bab9eaf4773a7698b678f1b5d26fd8fb19f8bfa21fa2779a588
+        blksum:
+          filename: tebako-runtime-2.8.75-bun-1.4.4-linux-musl-arm64.tfs.blksum.json
+          sha256: 544dd4879391f73535cabc18ac646251d4ac71611ab58ca7663eada7b23ce298
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.75-bun-1.4.4-macos-arm64.tfs
+        sha256: 6634614f84118537a6ccb7439818c6cbb4ac1ce3876409d248a2076ed670d0f0
+        blksum:
+          filename: tebako-runtime-2.8.75-bun-1.4.4-macos-arm64.tfs.blksum.json
+          sha256: f234e7ca601496e6236cc9b06fc91b4dbd0dc6ddc47809c3547fa6beb421236d
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.75-bun-1.4.4-windows-ucrt-arm64.tfs
+        sha256: 3ef73fa40ba7420c6c0363ea1bdbd635e83aedb50bda6068ec46185be893e392
+        blksum:
+          filename: tebako-runtime-2.8.75-bun-1.4.4-windows-ucrt-arm64.tfs.blksum.json
+          sha256: 5fc0e67089ea143f3d1ca58afae0ca822d8ef955dea74e6c32bfd51ba9e04b7b
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.75-bun-1.4.4-linux-gnu-x86_64.tfs
+        sha256: 9a9a5da29aeb5110a25c858d1b1bc87997049f12b41884f5ed4cb214564fff8e
+        blksum:
+          filename: tebako-runtime-2.8.75-bun-1.4.4-linux-gnu-x86_64.tfs.blksum.json
+          sha256: '08e45d8129471de8867fff6d6b4d7c78b27b78fe41c8ce01cbe5badc5ab63dc9'
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.75-bun-1.4.4-linux-musl-x86_64.tfs
+        sha256: 42e3a662380c01c74af058c3a19f3ce3c45224cae77cea88f01a8701a02e4942
+        blksum:
+          filename: tebako-runtime-2.8.75-bun-1.4.4-linux-musl-x86_64.tfs.blksum.json
+          sha256: 1e78daa9ef7829c7113670940d0042e82aec5160e47af1d15015448ba03b054a
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.75-bun-1.4.4-macos-x86_64.tfs
+        sha256: 14ae7b28d12d3cf60c8aae69a58adeccf8d73a15fdb1935d70fb59b6e1d78b8d
+        blksum:
+          filename: tebako-runtime-2.8.75-bun-1.4.4-macos-x86_64.tfs.blksum.json
+          sha256: 1f1fe406b289a67cf703ae87d4e17cecd546052a4508620ab40d4762ba82e38b
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.75-bun-1.4.4-windows-ucrt64.tfs
+        sha256: 9be9fd7a0ee19069b560a842cb4daee5e79b306e91499a24b0c1e812ed4e3391
+        blksum:
+          filename: tebako-runtime-2.8.75-bun-1.4.4-windows-ucrt64.tfs.blksum.json
+          sha256: 024d9eb9222675ac99cd7bfa1a12e44cd330f59f4e670ec8d69a94f60cd50d47
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.75
+  - version: 1.4.5-2.8.102
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.102-bun-1.4.5-linux-gnu-arm64.tfs
+        sha256: 2b9b0a9d629fa0822a3ac85fe118e9b11c04eea19e522fd579589c6e52f7a1d7
+        blksum:
+          filename: tebako-runtime-2.8.102-bun-1.4.5-linux-gnu-arm64.tfs.blksum.json
+          sha256: f909a2d7de97ed7bb3f46b1001d6413c39bc1f9f5853a76e4f873275bf8eca95
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.102-bun-1.4.5-linux-musl-arm64.tfs
+        sha256: 20fc87246fb4f67799868c36aa285c7ce1180615f58f009691211d57f95f3711
+        blksum:
+          filename: tebako-runtime-2.8.102-bun-1.4.5-linux-musl-arm64.tfs.blksum.json
+          sha256: dc7bb7215487ac78e5ce32b88aa869301ec50612b2f091736a509f3d99231f68
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.102-bun-1.4.5-macos-arm64.tfs
+        sha256: efcc281861d4b5585858fc0a72cc7c4a098df1239be4d1c878afe67d58150f95
+        blksum:
+          filename: tebako-runtime-2.8.102-bun-1.4.5-macos-arm64.tfs.blksum.json
+          sha256: add64fcba7494aee8f4ee647599f3c5a618a08db19b1cd5e62ab66bccc9788f6
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.102-bun-1.4.5-windows-ucrt-arm64.tfs
+        sha256: 45d9a3576d9bc35c44f09265addbd103a1f4e72527bb7933e8abbb0122b6a154
+        blksum:
+          filename: tebako-runtime-2.8.102-bun-1.4.5-windows-ucrt-arm64.tfs.blksum.json
+          sha256: 6dcc5886d533fe7c99581af31408244b066a810e55097f2ae75fd91f0b48a2a0
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.102-bun-1.4.5-linux-gnu-x86_64.tfs
+        sha256: 8ce2d0a2d18d4533ce163c46b0da82aabb22b6a8e360fd8963a6aa166d6fc2a0
+        blksum:
+          filename: tebako-runtime-2.8.102-bun-1.4.5-linux-gnu-x86_64.tfs.blksum.json
+          sha256: c4865273468f1e52cd28933ed879a5c199de9f29099d0abd076696873f57bf15
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.102-bun-1.4.5-linux-musl-x86_64.tfs
+        sha256: b36faa41d9575a3435495e59a8d1a5440c29c1ba5dedbeb46d117a9b25fe540c
+        blksum:
+          filename: tebako-runtime-2.8.102-bun-1.4.5-linux-musl-x86_64.tfs.blksum.json
+          sha256: 9069b706a5216b659af4c570964ca5d647f9dc4fd9a9c867a77673f75e7e1eb1
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.102-bun-1.4.5-macos-x86_64.tfs
+        sha256: 5fa46fe8d72316986a1e6e188208a7e4c166833a746c83b37eb0dfa9f4e73d8a
+        blksum:
+          filename: tebako-runtime-2.8.102-bun-1.4.5-macos-x86_64.tfs.blksum.json
+          sha256: de2324fc6c30d75179c78be7132679d21032ead03ff9f77644b2a73408c2392f
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.102-bun-1.4.5-windows-ucrt64.tfs
+        sha256: 5b7c34dc063126c78a51cab582b3ed28702482a417525c01d9f3d88e6aabdf1e
+        blksum:
+          filename: tebako-runtime-2.8.102-bun-1.4.5-windows-ucrt64.tfs.blksum.json
+          sha256: beafc6d927f6efafb5a1f826980d115fbba5be998036dd10fae724e424d334d4
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.102
+  - version: 1.4.5-2.8.103
+    platforms:
+      aarch64-linux-gnu:
+        artifact: tebako-runtime-2.8.103-bun-1.4.5-linux-gnu-arm64.tfs
+        sha256: f125827fbb4a92c7c761550c06a77afa96fecf9915399993b2b54be95ae4a1e9
+        blksum:
+          filename: tebako-runtime-2.8.103-bun-1.4.5-linux-gnu-arm64.tfs.blksum.json
+          sha256: 69e881f7ca2ad25f30e89bb7b42e12a0113135e734170f57b2cc667dd5d9373c
+      aarch64-linux-musl:
+        artifact: tebako-runtime-2.8.103-bun-1.4.5-linux-musl-arm64.tfs
+        sha256: 13496f35ed6f1850ea2e5d5a073823a8dfee69c3a6cc6f082ca3077b657a4475
+        blksum:
+          filename: tebako-runtime-2.8.103-bun-1.4.5-linux-musl-arm64.tfs.blksum.json
+          sha256: 02f6753fa1b87e1c51db5a94fe4c1c62c5b3fb773d94040ea6e2d6b2c444108c
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.103-bun-1.4.5-macos-arm64.tfs
+        sha256: 4d06ccf7b95c2df77e0b2587953e5a5b3c28fceda0e2d2e7e158f93d0c05d561
+        blksum:
+          filename: tebako-runtime-2.8.103-bun-1.4.5-macos-arm64.tfs.blksum.json
+          sha256: 62323a7856b7ac4d3d9f33cdcb2247c7e0424769706383f083d13b5495ab73e1
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.103-bun-1.4.5-windows-ucrt-arm64.tfs
+        sha256: ac6f31775cb27a7341d8ce4e52b191a9e3235549d7e68cbbb72c2dc4faeec8b3
+        blksum:
+          filename: tebako-runtime-2.8.103-bun-1.4.5-windows-ucrt-arm64.tfs.blksum.json
+          sha256: bde5b8e36f5d71e85f8acf3cff382cbca6d1bb63314f24fc60e04ae687755d02
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.103-bun-1.4.5-linux-gnu-x86_64.tfs
+        sha256: 4d4aa917d1d22576a83177b3c9977009e0fdd98ed03b9083d6c44889cfe5f10d
+        blksum:
+          filename: tebako-runtime-2.8.103-bun-1.4.5-linux-gnu-x86_64.tfs.blksum.json
+          sha256: 227c548ed20998cca74fe4094f714295f927a1f84fc04b91c14d19907aa0178e
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.103-bun-1.4.5-linux-musl-x86_64.tfs
+        sha256: 92cd4079cdaa37cc7897c21cc826dc5215335dd2e6fa69a41ca48baeaaa47084
+        blksum:
+          filename: tebako-runtime-2.8.103-bun-1.4.5-linux-musl-x86_64.tfs.blksum.json
+          sha256: 27c6eefd42e071fd7dc0415e76d69a290036e096c819f4d80714da085fb7e04e
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.103-bun-1.4.5-macos-x86_64.tfs
+        sha256: cf281d09c049b0b2948411e086a7e46627e286e79ac0ca06700f689cd7cfd29f
+        blksum:
+          filename: tebako-runtime-2.8.103-bun-1.4.5-macos-x86_64.tfs.blksum.json
+          sha256: c56e30c4c7f6e69d2a6a50f258b6aed95879a726a8b729e2be0f5162c56568d1
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.103-bun-1.4.5-windows-ucrt64.tfs
+        sha256: e3934e7e381a052be3abd58f882b1ac7bf2e36a99292405758c8c7d6d3420bce
+        blksum:
+          filename: tebako-runtime-2.8.103-bun-1.4.5-windows-ucrt64.tfs.blksum.json
+          sha256: a3c2fd631182fd05b29f8406a4e8a2e2723047e1ecec41f560474283a15ee3a2
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-bun:v2.8.103
+  engine: bun
+  implementation: bun
+  default: 1.4.5-2.8.103
 # source: tamatebako/tebako-runtime-openjdk
 - name: openjdk
   kind: runtime

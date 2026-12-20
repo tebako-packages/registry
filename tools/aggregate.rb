@@ -86,6 +86,24 @@ def build
   # mirror never blocks the whole registry. Divergence with NO owner
   # among the carriers is a real fork: fail closed, naming the carriers
   # (never a priority pick among peers).
+  # Runtime payloads are named by their engine (`ruby`) while their
+  # factory repo is named after the factory convention
+  # (`tebako-runtime-ruby`) — the repo-name ownership rule below misses
+  # them, so a feedstock's provider mirror (metanorma carries the ruby
+  # rows it installs) diverging from the factory's own registry would
+  # read as a fork. Name the owning factory explicitly; the resolution
+  # stays owner-wins with the loud stale-mirror warning.
+  payload_owners = {
+    "ruby" => "tamatebako/tebako-runtime-ruby",
+    "python" => "tamatebako/tebako-runtime-python",
+    "node" => "tamatebako/tebako-runtime-node",
+    "bun" => "tamatebako/tebako-runtime-bun",
+    "openjdk" => "tamatebako/tebako-runtime-openjdk",
+    "jruby" => "tamatebako/tebako-runtime-jruby",
+    "truffleruby" => "tamatebako/tebako-runtime-truffleruby",
+    "php" => "tamatebako/tebako-runtime-php",
+  }.freeze
+
   rows_by_name = Hash.new { |h, k| h[k] = [] }
   order = []
   feedstocks.each do |org, repo|
@@ -109,7 +127,8 @@ def build
     row = if entries.map(&:first).uniq.length == 1
             entries.first.first
           else
-            owner = sources.find { |s| s.split("/", 2).last == name }
+            owner = sources.find { |s| s.split("/", 2).last == name } ||
+                    (payload_owners[name] if sources.include?(payload_owners[name]))
             unless owner
               raise "divergent rows for payload '#{name}': carried by #{sources.join(', ')} " \
                     "but the rows differ and no carrier owns the name — one payload name, one truth; reconcile the feedstocks"
