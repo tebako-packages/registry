@@ -55,15 +55,57 @@ jobs:
           body: |
             Automated aggregate regeneration (the drift from the feedstocks' published rows). Auto-merges when the parity check goes green — the committed file must equal a fresh regeneration.
 
-      - name: Auto-merge the drift PR
+      - name: Wait for the drift PR's checks and merge it
         env:
           GH_TOKEN: ${{ secrets.TEBAKO_CI_PAT_TOKEN }}
+        # Auto-merge is not enabled on this repository, so `gh pr merge
+        # --auto` fails and a direct merge races the checks this same
+        # run just triggered (tebako-packages/registry#33). Wait for the
+        # two checks the PR must clear — parity and the CLA gate — and
+        # then merge explicitly; a red check or a timeout fails the job
+        # with a named error instead of swallowing it.
         run: |
-          # --auto rides the parity gate; the direct fallback covers
-          # repos where auto-merge is disabled (the feedstock's bot PR
-          # convention). A no-drift run never reaches here (the step
-          # above no-ops on a clean tree).
-          gh pr merge --auto --squash aggregate/drift || gh pr merge --squash aggregate/drift || true
+          set -euo pipefail
+          pr=$(gh pr list --head aggregate/drift --state open --json number --jq '.[0].number // empty')
+          if [ -z "$pr" ]; then
+            echo "no open aggregate/drift PR — nothing to merge"
+            exit 0
+          fi
+          echo "aggregate drift PR: #$pr"
+          ready=""
+          for i in $(seq 1 30); do
+            out=$(gh pr checks "$pr" --json name,bucket 2>/dev/null || echo '[]')
+            verdict=$(jq -r '
+              (["parity", "cla/ribose"]) as $need
+              | {
+                  fail: [.[] | select((.name as $n | $need | index($n)) and .bucket == "fail") | .name],
+                  pass: [.[] | select((.name as $n | $need | index($n)) and .bucket == "pass") | .name]
+                }
+              | if (.fail | length) > 0 then "fail:\(.fail | join(","))"
+                elif (.pass | length) == 2 then "pass"
+                else "pending" end' <<<"$out")
+            case "$verdict" in
+              pass) ready=1; break ;;
+              fail:*)
+                echo "::error::aggregate drift PR #$pr checks failed: ${verdict#fail:}"
+                gh pr checks "$pr" || true
+                exit 1
+                ;;
+              *) sleep 20 ;;
+            esac
+          done
+          if [ -z "$ready" ]; then
+            echo "::error::aggregate drift PR #$pr checks did not finish within 10 minutes"
+            gh pr checks "$pr" || true
+            exit 1
+          fi
+          state=$(gh pr view "$pr" --json state --jq .state)
+          if [ "$state" != "OPEN" ]; then
+            echo "aggregate drift PR #$pr is $state — already closed"
+            exit 0
+          fi
+          gh pr merge "$pr" --squash --delete-branch
+          echo "merged aggregate drift PR #$pr"
 
       # Tell tebako.org the catalog's source of truth moved: its catalog
       # workflow regenerates the data file by drift PR (daily schedule is
