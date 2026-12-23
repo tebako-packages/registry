@@ -36,6 +36,16 @@ $ ruby tools/aggregate.rb --check   # parity assertion (CI)
   drift, and runs `--check` on every push and pull request, so a
   hand-edit goes red.
 
+## Security and vulnerability handling
+
+Report vulnerabilities privately through the organization's
+[vulnerability-handling statement](https://github.com/tebako-packages/.github/blob/main/SECURITY.md).
+The operational process — SBOM scans against OSV, per-feedstock findings,
+advisories, and the fleet ignore policy — is documented in
+[tamatebako/tebako's vulnerability process](https://github.com/tamatebako/tebako/blob/main/docs/vulnerability-process.md);
+consumer-facing evidence is collected in the
+[CRA compliance guide](https://tebako.org/docs/guides/compliance/).
+
 ## Adding a feedstock to the catalog
 
 List it in `feedstocks.txt` (one repo name per line). Its rows appear
