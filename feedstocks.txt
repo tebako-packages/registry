@@ -29,3 +29,6 @@ tamatebako/tebako-runtime-python
 pydata
 tamatebako/tebako-runtime-php
 toolkits
+tamatebako/tebako-runtime-julia
+tamatebako/tebako-runtime-r
+tamatebako/tebako-runtime-dotnet
