@@ -22807,3 +22807,138 @@ payloads:
     entrypoints:
     - yq
   default: 4.54.3
+# source: tamatebako/tebako-runtime-julia
+- name: julia
+  kind: runtime
+  versions:
+  - version: 1.13.4-0.1.0
+    platforms:
+      aarch64-macos:
+        artifact: tebako-runtime-0.1.0-julia-1.13.4-macos-arm64.tfs
+        sha256: 07c79609c3f7c37e157f695b039302d5c9d2f566997162b347734e0d7aeb9719
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-0.1.0-julia-1.13.4-linux-gnu-x86_64.tfs
+        sha256: 496bb9f5915559e043479480de0db55e1555cdd950062a5107090e9e6c4628e3
+      x86_64-macos:
+        artifact: tebako-runtime-0.1.0-julia-1.13.4-macos-x86_64.tfs
+        sha256: 5397b938c5e770689be1efa253760d4c6d8d639ce69a23f2c1446e8787890edc
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-0.1.0-julia-1.13.4-windows-ucrt64.tfs
+        sha256: 647867d63747329904a67e9850915e0d5cff583c50061001955444a88cea51e8
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-julia:v0.1.0
+  - version: 1.13.5-0.1.1
+    platforms:
+      aarch64-macos:
+        artifact: tebako-runtime-0.1.1-julia-1.13.5-macos-arm64.tfs
+        sha256: 9ea1e38876495fcc4ef15e2abeb3736222504d62ce74ec868bea0b000f570039
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-0.1.1-julia-1.13.5-linux-gnu-x86_64.tfs
+        sha256: 02f1e591be687e17cc6f1680d064e4c3dd2dcfaf08167caf44d05133d4dc6ece
+      x86_64-macos:
+        artifact: tebako-runtime-0.1.1-julia-1.13.5-macos-x86_64.tfs
+        sha256: 4c111f7d9fb77e9474850bd4b622bca4da60057c1ef96a55c3bd47d1df25f459
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-0.1.1-julia-1.13.5-windows-ucrt64.tfs
+        sha256: f201c720cf05e287698375238d3a375ee7e550ea762bc4d6c6ffcf3661f94750
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-julia:v0.1.1
+  engine: julia
+  implementation: julia
+  default: 1.13.5-0.1.1
+# source: tamatebako/tebako-runtime-r
+- name: r
+  kind: runtime
+  versions:
+  - version: 4.6.2-0.1.0
+    platforms:
+      aarch64-linux-musl:
+        artifact: tebako-runtime-0.1.0-r-4.6.2-linux-musl-arm64.tfs
+        sha256: b0fde39d533ba848b88d11c5e89ac800d059419cd99eeef17cc9253381de2c3c
+      aarch64-macos:
+        artifact: tebako-runtime-0.1.0-r-4.6.2-macos-arm64.tfs
+        sha256: eb46cdc6e38b3fa5868925376ebc3fb24361b6d80849e70e3978fab84ad9cfe7
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-0.1.0-r-4.6.2-linux-gnu-x86_64.tfs
+        sha256: 5c355cb289e760d4c1a9635230a1d4a0359e6c7f16e813053c318d7f4c6a8860
+      x86_64-linux-musl:
+        artifact: tebako-runtime-0.1.0-r-4.6.2-linux-musl-x86_64.tfs
+        sha256: 2d6437e6b9ff1bb85a5a65123980a77beaa2abdd089ca0cfbec5ecbfe6f5afe3
+      x86_64-macos:
+        artifact: tebako-runtime-0.1.0-r-4.6.2-macos-x86_64.tfs
+        sha256: 207063649165dccf98de7ab960686c92c9193e9d295b13f392d9f0d788eb82f7
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-r:v0.1.0
+  - version: 4.6.2-0.1.1
+    platforms:
+      aarch64-linux-musl:
+        artifact: tebako-runtime-0.1.1-r-4.6.2-linux-musl-arm64.tfs
+        sha256: bc7a8e7103bdd9ed23aa6fcab0cb85311a9b8a6bfa829c099e2ffd6a4e6d665f
+      aarch64-macos:
+        artifact: tebako-runtime-0.1.1-r-4.6.2-macos-arm64.tfs
+        sha256: a8e9945c91b8109dfadabd9d727dd89e1975338115dccf42d1dba46cb47d3eba
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-0.1.1-r-4.6.2-linux-gnu-x86_64.tfs
+        sha256: 938c985e7c44ec12384a2726d40c3bdce8ad41edf01b224d6cce0556b7e3a078
+      x86_64-linux-musl:
+        artifact: tebako-runtime-0.1.1-r-4.6.2-linux-musl-x86_64.tfs
+        sha256: 8685118ee139174e136fe823ad6633f9be5600146f1ec2f00688b589c398a201
+      x86_64-macos:
+        artifact: tebako-runtime-0.1.1-r-4.6.2-macos-x86_64.tfs
+        sha256: e0e22a9ab4c64bbbd94a672ea13bb6d93a747e16f3f20e9092c9de92c7c0ccd6
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-r:v0.1.1
+  engine: r
+  implementation: r
+  default: 4.6.2-0.1.1
+# source: tamatebako/tebako-runtime-dotnet
+- name: dotnet
+  kind: runtime
+  versions:
+  - version: 10.0.404-2.8.83
+    platforms:
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.83-dotnet-10.0.404-macos-arm64.tfs
+        sha256: 313ff126b9bc84f3cba176cdd3fdaf8afaae8f2547c9c85fbba620f1f5f0a231
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.83-dotnet-10.0.404-windows-ucrt-arm64.tfs
+        sha256: cf6990d202072d48cad89929ded08886a50a3c316d787675638e3e678c52ccc3
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.83-dotnet-10.0.404-linux-gnu-x86_64.tfs
+        sha256: 688046fabbb117f9b6546d4506f42e37944f7768a76cb1688a8c74ae28c70e82
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.83-dotnet-10.0.404-linux-musl-x86_64.tfs
+        sha256: 57e2960b439358c74edcd5978595d04309f8845784d18ae7ced06f7a0815c072
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.83-dotnet-10.0.404-macos-x86_64.tfs
+        sha256: fe58779479359bec3f64f6817074c541c9c3e5991cb6a289abe2fed598569db1
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.83-dotnet-10.0.404-windows-ucrt64.tfs
+        sha256: 358b2d3b38c98b57cef9127b50f694d8e935a71961c8ca58378c2ff5ef48026f
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-dotnet:v2.8.83
+  - version: 10.0.404-2.8.86
+    platforms:
+      aarch64-macos:
+        artifact: tebako-runtime-2.8.86-dotnet-10.0.404-macos-arm64.tfs
+        sha256: 775d7b3aa28093071a901f81fd76b61bada0f7c3430b786973ea3a77a623b7e2
+      aarch64-windows-ucrt:
+        artifact: tebako-runtime-2.8.86-dotnet-10.0.404-windows-ucrt-arm64.tfs
+        sha256: 27710f4ee4a8cec3fa57ae81d83d39712c6fa24023e06bb60e51263ab3fdcd14
+      x86_64-linux-gnu:
+        artifact: tebako-runtime-2.8.86-dotnet-10.0.404-linux-gnu-x86_64.tfs
+        sha256: 5eb4e0edf73398009f4c72404dd67f2161caf8cbd5ff1f8ae5e48da759311781
+      x86_64-linux-musl:
+        artifact: tebako-runtime-2.8.86-dotnet-10.0.404-linux-musl-x86_64.tfs
+        sha256: 5a260c1f378bec6316da994ff785ffa0d76f6c67d609dda8d0af8d790d4850ca
+      x86_64-macos:
+        artifact: tebako-runtime-2.8.86-dotnet-10.0.404-macos-x86_64.tfs
+        sha256: 9acbf1e9c8f4ba91a024766a817495e24f33cbaf10a60e4f91ed8e02cad4c374
+      x86_64-windows-ucrt:
+        artifact: tebako-runtime-2.8.86-dotnet-10.0.404-windows-ucrt64.tfs
+        sha256: 6d0f7231cb4c50da8fd2b7d67508c6708526301953d6d0592f8fa6105af3fc4c
+    release:
+      ref: tfs:github:tamatebako/tebako-runtime-dotnet:v2.8.86
+  engine: dotnet
+  implementation: dotnet
+  default: 10.0.404-2.8.86
